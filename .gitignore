@@ -1,0 +1,11 @@
+# 构建产物
+ork-rs/target/
+ork-rs/dist/
+*.pdb
+*.exe
+
+# DSH 会话内部文件
+.scratch/
+ork-rs/.scratch/
+.dsh-project.json
+AGENTS.md

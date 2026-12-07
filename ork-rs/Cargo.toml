@@ -1,0 +1,28 @@
+[package]
+name = "ork-translator"
+version = "2.0.0"
+edition = "2021"
+description = "兽人语转换器 (Rust + egui) — 中↔兽人语语义翻译, 词典逆向自 GW40K 小说语料"
+
+[lib]
+name = "ork_translator"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ork-translator"
+path = "src/main.rs"
+
+[[bin]]
+name = "ork-cli"
+path = "src/bin/ork-cli.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+eframe = "0.31"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

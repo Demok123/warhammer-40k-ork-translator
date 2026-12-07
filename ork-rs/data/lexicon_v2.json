@@ -1,0 +1,2352 @@
+{
+ "source": "兽人语对照表_v2.xlsx + GW40K小说语料逆向(4451句/73书)",
+ "version": 2,
+ "stats": {
+  "corpus_lines": 3952,
+  "books_with_hits": 73,
+  "distinct_ork_tokens": 86,
+  "words": 152,
+  "ch2ork": 172
+ },
+ "alphabet": [
+  {
+   "rune": "A",
+   "en": "Letter A",
+   "zh": "字母 A"
+  },
+  {
+   "rune": "Ag",
+   "en": "Letter combination Ag",
+   "zh": "字母组合 Ag"
+  },
+  {
+   "rune": "Ar",
+   "en": "Letter combination Ar",
+   "zh": "字母组合 Ar"
+  },
+  {
+   "rune": "B",
+   "en": "Letter B",
+   "zh": "字母 B"
+  },
+  {
+   "rune": "D",
+   "en": "Letter D",
+   "zh": "字母 D"
+  },
+  {
+   "rune": "Du",
+   "en": "Letter combination Du",
+   "zh": "字母组合 Du"
+  },
+  {
+   "rune": "E, Ee or I",
+   "en": "Letters E, Ee or I (same sound)",
+   "zh": "字母 E、Ee 或 I（读音相同）"
+  },
+  {
+   "rune": "F",
+   "en": "Letter F",
+   "zh": "字母 F"
+  },
+  {
+   "rune": "G",
+   "en": "Letter G",
+   "zh": "字母 G"
+  },
+  {
+   "rune": "Ga",
+   "en": "Letter combination Ga",
+   "zh": "字母组合 Ga"
+  },
+  {
+   "rune": "Go",
+   "en": "Letter combination Go",
+   "zh": "字母组合 Go"
+  },
+  {
+   "rune": "Gr",
+   "en": "Letter combination Gr",
+   "zh": "字母组合 Gr"
+  },
+  {
+   "rune": "Gu",
+   "en": "Letter combination Gu",
+   "zh": "字母组合 Gu"
+  },
+  {
+   "rune": "H",
+   "en": "Letter H",
+   "zh": "字母 H"
+  },
+  {
+   "rune": "K, C or Q",
+   "en": "Letters K, C or Q (same sound)",
+   "zh": "字母 K、C 或 Q（读音相同）"
+  },
+  {
+   "rune": "L",
+   "en": "Letter L",
+   "zh": "字母 L"
+  },
+  {
+   "rune": "M",
+   "en": "Letter M",
+   "zh": "字母 M"
+  },
+  {
+   "rune": "Ma",
+   "en": "Letter combination Ma",
+   "zh": "字母组合 Ma"
+  },
+  {
+   "rune": "Mo",
+   "en": "Letter combination Mo",
+   "zh": "字母组合 Mo"
+  },
+  {
+   "rune": "N",
+   "en": "Letter N",
+   "zh": "字母 N"
+  },
+  {
+   "rune": "Na",
+   "en": "Letter combination Na",
+   "zh": "字母组合 Na"
+  },
+  {
+   "rune": "Nt",
+   "en": "Letter combination Nt",
+   "zh": "字母组合 Nt"
+  },
+  {
+   "rune": "O",
+   "en": "Letter O",
+   "zh": "字母 O"
+  },
+  {
+   "rune": "Og",
+   "en": "Letter combination Og",
+   "zh": "字母组合 Og"
+  },
+  {
+   "rune": "Ork",
+   "en": "The word Ork",
+   "zh": "单词 Ork（兽人）"
+  },
+  {
+   "rune": "Ot",
+   "en": "Letter combination Ot",
+   "zh": "字母组合 Ot"
+  },
+  {
+   "rune": "P",
+   "en": "Letter P",
+   "zh": "字母 P"
+  },
+  {
+   "rune": "R",
+   "en": "Letter R",
+   "zh": "字母 R"
+  },
+  {
+   "rune": "S",
+   "en": "Letter S",
+   "zh": "字母 S"
+  },
+  {
+   "rune": "Sh",
+   "en": "Letter combination Sh",
+   "zh": "字母组合 Sh"
+  },
+  {
+   "rune": "Sk",
+   "en": "Letter combination Sk",
+   "zh": "字母组合 Sk"
+  },
+  {
+   "rune": "Sn",
+   "en": "Letter combination Sn",
+   "zh": "字母组合 Sn"
+  },
+  {
+   "rune": "T or Th",
+   "en": "Letters T or Th (same sound)",
+   "zh": "字母 T 或 Th（读音相同）"
+  },
+  {
+   "rune": "U or Ou",
+   "en": "Letters U or Ou (same sound)",
+   "zh": "字母 U 或 Ou（读音相同）"
+  },
+  {
+   "rune": "Ug or Uk",
+   "en": "Letter combinations Ug or Uk (same sound)",
+   "zh": "字母组合 Ug 或 Uk（读音相同）"
+  },
+  {
+   "rune": "Ur",
+   "en": "Letter combination Ur",
+   "zh": "字母组合 Ur"
+  },
+  {
+   "rune": "Uz",
+   "en": "Letter combination Uz",
+   "zh": "字母组合 Uz"
+  },
+  {
+   "rune": "V",
+   "en": "Letter V",
+   "zh": "字母 V"
+  },
+  {
+   "rune": "W",
+   "en": "Letter W",
+   "zh": "字母 W"
+  },
+  {
+   "rune": "Wa",
+   "en": "Letter combination Wa",
+   "zh": "字母组合 Wa"
+  },
+  {
+   "rune": "Y",
+   "en": "Letter Y",
+   "zh": "字母 Y"
+  },
+  {
+   "rune": "Z",
+   "en": "Letter Z",
+   "zh": "字母 Z"
+  },
+  {
+   "rune": "Zu",
+   "en": "Letter combination Zu",
+   "zh": "字母组合 Zu"
+  },
+  {
+   "rune": "0",
+   "en": "Numeral 0",
+   "zh": "数字 0"
+  },
+  {
+   "rune": "1",
+   "en": "Numeral 1",
+   "zh": "数字 1"
+  },
+  {
+   "rune": "2",
+   "en": "Numeral 2",
+   "zh": "数字 2"
+  },
+  {
+   "rune": "3",
+   "en": "Numeral 3",
+   "zh": "数字 3"
+  },
+  {
+   "rune": "4",
+   "en": "Numeral 4",
+   "zh": "数字 4"
+  },
+  {
+   "rune": "5",
+   "en": "Numeral 5",
+   "zh": "数字 5"
+  },
+  {
+   "rune": "Lots",
+   "en": "Lots, many (plural marker)",
+   "zh": "许多、大量（表示复数）"
+  },
+  {
+   "rune": "Word Divider",
+   "en": "Word divider: separates words",
+   "zh": "分词符：用于分隔单词"
+  },
+  {
+   "rune": "Name Starter",
+   "en": "Name starter: marks the beginning of a name",
+   "zh": "名字起始符：标记人名的开头"
+  }
+ ],
+ "words": [
+  {
+   "ork": "Bad'un",
+   "en": "Renegade, outcast",
+   "zh": "叛徒、被放逐者",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Bad",
+   "en": "Evil, bad, wicked, brave, strong, tough",
+   "zh": "邪恶的、坏的；勇猛的、强壮坚韧的",
+   "freq": 96,
+   "examples": []
+  },
+  {
+   "ork": "Bark",
+   "en": "Voice, command, shout",
+   "zh": "嗓音、命令、呼喊",
+   "freq": 11,
+   "examples": [
+    "I don’t know. Death doesn’t want me yet.’ Fabius gave a short bark of laughter, grim and humourless.",
+    "Besides, we’re hunting kraken, remember?’ A flash at his feet caught his eye and he gave a bark of laughter."
+   ]
+  },
+  {
+   "ork": "Beekee",
+   "en": "Marine",
+   "zh": "陆战队员（星际战士）",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Blitz",
+   "en": "Invasion, devastate",
+   "zh": "入侵、毁灭",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Bog",
+   "en": "Brown",
+   "zh": "棕色",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Bonk",
+   "en": "'Ed butt, duel",
+   "zh": "用头撞、决斗",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Boss",
+   "en": "Leader, officer, head Ork, warlord",
+   "zh": "首领、军官、兽人头目、军阀",
+   "freq": 265,
+   "examples": [
+    "Yes, boss,’ whimpered the grot.",
+    "Boss said he wants to fight, git,"
+   ]
+  },
+  {
+   "ork": "Bugeye",
+   "en": "Alien, Genestealer, Tyranid",
+   "zh": "异形、基因窃取者、泰伦虫族",
+   "freq": 1,
+   "examples": []
+  },
+  {
+   "ork": "Daka",
+   "en": "Attack, noisy weapon, shoot, fight",
+   "zh": "攻击、吵闹的武器、射击、战斗",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Dreg",
+   "en": "Destroy, rip, cut, break up, take apart",
+   "zh": "摧毁、撕裂、切碎、拆解",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Duff",
+   "en": "Vanquish, beat, chastise",
+   "zh": "击败、痛打、惩戒",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Dur",
+   "en": "Fortress, stronghold, city, armour",
+   "zh": "堡垒、要塞、城市、装甲",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Duruk",
+   "en": "Forcefield",
+   "zh": "力场",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Eadbanga",
+   "en": "Weirdboy",
+   "zh": "怪奇小子（兽人灵能者）",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Fing",
+   "en": "Mutant",
+   "zh": "变异体",
+   "freq": 60,
+   "examples": [
+    "So now we got just one more fing to do,",
+    "An’ you don’t fink dis fing’s got a Gaze of Mork?"
+   ]
+  },
+  {
+   "ork": "Flash",
+   "en": "Banner, badge",
+   "zh": "旗帜、徽章",
+   "freq": 42,
+   "examples": [
+    "Dat ain’t much,’ one of the Flash Gitz said.",
+    "Yoo could take ’im, kaptin!’ one of the Flash Gitz piped up loyally to Badrukk, who let out a tearing laugh."
+   ]
+  },
+  {
+   "ork": "Fung",
+   "en": "Drop, food",
+   "zh": "掉落、食物",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Garg",
+   "en": "Huge, big, terrifying, noisy, powerful",
+   "zh": "巨大、庞大、可怕、吵闹、强大",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Gargant",
+   "en": "Titan, large robot",
+   "zh": "泰坦、巨型机器人",
+   "freq": 33,
+   "examples": [
+    "I didn’t kill a zoggin’ gargant jus’ to stand here like a bleedin’ grot,",
+    "There’s at least one gargant-sized cocoon up there, in the lower webs, and plenty of grots. Looks like the spiders are playing carrion bird."
+   ]
+  },
+  {
+   "ork": "Git",
+   "en": "Enemy, troublemaker, nuisance",
+   "zh": "敌人、捣蛋鬼、讨厌鬼",
+   "freq": 103,
+   "examples": []
+  },
+  {
+   "ork": "Gob",
+   "en": "Mouth, eat, drink, speak out of turn",
+   "zh": "嘴、吃、喝、插嘴",
+   "freq": 10,
+   "examples": []
+  },
+  {
+   "ork": "Gof",
+   "en": "Warlike, spiky, metal, black, night",
+   "zh": "好战的、带尖刺的、金属、黑色、夜晚",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Gog",
+   "en": "God, power",
+   "zh": "神、力量",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Gor",
+   "en": "Blood, red, slaughter, wound",
+   "zh": "血、红色、屠杀、伤口",
+   "freq": 2,
+   "examples": []
+  },
+  {
+   "ork": "Grim",
+   "en": "Ruthless, prowess, face, dangerous",
+   "zh": "冷酷无情、勇武、面孔、危险",
+   "freq": 23,
+   "examples": [
+    "All hail the grim cutter! All hail the tough stabber! All hail Skarsnik!",
+    "I don’t know. Death doesn’t want me yet.’ Fabius gave a short bark of laughter, grim and humourless."
+   ]
+  },
+  {
+   "ork": "Grod",
+   "en": "Best friend or favourite enemy",
+   "zh": "最好的朋友或最喜爱的敌人",
+   "freq": 2,
+   "examples": [
+    "If you mean to ask, did Yarrick consider Ghazghkull to be his grod? Well. I can certainly confirm he hated him with every fibre of his being.’ That seemed to satisfy Makari, at least, when Biter passed it on to the grot."
+   ]
+  },
+  {
+   "ork": "Grot",
+   "en": "Gretchin, servant, slave",
+   "zh": "格雷钦（小兵哥布林）、仆从、奴隶",
+   "freq": 266,
+   "examples": [
+    "Yoo’re da smartest grot I know!",
+    "No such thing as a grot psyker,"
+   ]
+  },
+  {
+   "ork": "Grub",
+   "en": "Cunning, find, dig, hide",
+   "zh": "狡猾、寻找、挖掘、藏匿",
+   "freq": 5,
+   "examples": []
+  },
+  {
+   "ork": "Grunta",
+   "en": "Boar",
+   "zh": "野猪",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Gubbinz",
+   "en": "Engine, workings",
+   "zh": "引擎、机械装置",
+   "freq": 3,
+   "examples": []
+  },
+  {
+   "ork": "Gut",
+   "en": "Death, bones, skull, rocks, white",
+   "zh": "死亡、骨头、头骨、岩石、白色",
+   "freq": 18,
+   "examples": []
+  },
+  {
+   "ork": "Gutz",
+   "en": "Flesh, workings, engine, stamina",
+   "zh": "血肉、内脏、引擎、耐力",
+   "freq": 1,
+   "examples": [
+    "I reckon dey could do wiv da sort of ork wot has da smartz ta plan for a tinboy, an’ da gutz ta bring it down. An’ if I could ﬁx dat ork up, he might remember da painboy wot ﬁxed ’im, coz I reckon dat ork might be goin’ places. Know wot I mean?"
+   ]
+  },
+  {
+   "ork": "Kan",
+   "en": "Dreadnought",
+   "zh": "无畏机甲",
+   "freq": 7,
+   "examples": []
+  },
+  {
+   "ork": "Kanon",
+   "en": "Big gun, artillery, cannon",
+   "zh": "大炮、火炮、加农炮",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Kart",
+   "en": "Vehicle",
+   "zh": "载具、车辆",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Kop",
+   "en": "Head, helmet, hill, catch, see",
+   "zh": "头、头盔、山丘、抓住、看见",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Kroozer",
+   "en": "Ship, boat",
+   "zh": "舰船、船",
+   "freq": 9,
+   "examples": [
+    "Here ya go, boss. Whole loada humie weapon plans. Dere’s a partic’ly dakka one in dere, fer a big kannon what goes on da front of a kroozer…",
+    "Confirm life form reading on that kroozer for me."
+   ]
+  },
+  {
+   "ork": "Krump",
+   "en": "Noise, amplify",
+   "zh": "噪音、放大",
+   "freq": 9,
+   "examples": [
+    "There are plenty of scraps he can get into. Plenty of things for him to krump.",
+    "This is classic mek stuff. They get so caught up with their stupid, over complicated ideas. It’s not good enough to krump a humie with a choppa. No, you have to stab ’em with a staircase."
+   ]
+  },
+  {
+   "ork": "Lug",
+   "en": "Hear, listen, earring, advisor",
+   "zh": "听、倾听、耳环、顾问",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Lurk",
+   "en": "Danger, beware",
+   "zh": "危险、当心",
+   "freq": 4,
+   "examples": [
+    "But you’ve doomed yourself as well, Ragnar Blackmane. This world has already begun to unravel. Soon, it will return to the warp, and the things that lurk there will feast upon your soul! I shall savour your agonies like wine,"
+   ]
+  },
+  {
+   "ork": "Manik",
+   "en": "Insane",
+   "zh": "疯狂的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Mek",
+   "en": "Clever, technology, mechanical",
+   "zh": "聪明的、技术、机械的",
+   "freq": 34,
+   "examples": []
+  },
+  {
+   "ork": "Miff",
+   "en": "Mistake, wrong position, Tinboy",
+   "zh": "错误、错误的位置、锡皮小子",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Mob",
+   "en": "Tactical unit, formation",
+   "zh": "战术小队、编队",
+   "freq": 51,
+   "examples": []
+  },
+  {
+   "ork": "Mor",
+   "en": "Wild, feral, ancient",
+   "zh": "野性的、凶猛的、古老的",
+   "freq": 2,
+   "examples": []
+  },
+  {
+   "ork": "Naa",
+   "en": "No, negative prefix, not",
+   "zh": "不、否定前缀、非",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Naff",
+   "en": "Weedy, useless, inadequate",
+   "zh": "瘦弱的、无用的、不称职的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Nar",
+   "en": "Family, unit, command, crew",
+   "zh": "家族、单位、指挥部、船员",
+   "freq": 5,
+   "examples": []
+  },
+  {
+   "ork": "Naz",
+   "en": "Moon, white, shine, light, wealth",
+   "zh": "月亮、白色、闪耀、光、财富",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Nob",
+   "en": "Nobility, authority, high rank",
+   "zh": "贵族、权威、高阶",
+   "freq": 15,
+   "examples": []
+  },
+  {
+   "ork": "Nosh",
+   "en": "Feast, pickings, plunder",
+   "zh": "盛宴、战利品、掠夺",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Nurd",
+   "en": "Unlucky",
+   "zh": "倒霉的、不幸的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Og",
+   "en": "Owned by, property of, belonging to",
+   "zh": "属于、为……所有、归……所有",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Ooman",
+   "en": "Human",
+   "zh": "人类",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Ordz",
+   "en": "Many, loads",
+   "zh": "许多、大量",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Orky",
+   "en": "Ork, Ork civilisation, good, green",
+   "zh": "兽人、兽人文明、好的、绿色",
+   "freq": 6,
+   "examples": [
+    "Yeah?’ Snaggi wanted to give Lunk a taste of his boomstikk, but that seemed like a very orky thing to do."
+   ]
+  },
+  {
+   "ork": "Panzee",
+   "en": "Eldar",
+   "zh": "灵族（艾达）",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Razza",
+   "en": "Fun fair",
+   "zh": "游乐场、娱乐集会",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Ripoff",
+   "en": "Buy, sell, merchant, auction",
+   "zh": "买、卖、商人、拍卖",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Rokk",
+   "en": "Goff Rok (rock music)",
+   "zh": "摇滚（高夫摇滚乐）",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Rukk",
+   "en": "Attack, charge",
+   "zh": "攻击、冲锋",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Runt",
+   "en": "Small, snivelling, Gretchin",
+   "zh": "矮小、流鼻涕的、格雷钦小兵",
+   "freq": 75,
+   "examples": [
+    "Welcome home, Runt. I told you you was special. I keep saying so, don’t I?",
+    "Two hill goblins, a beast fing, a humie savage, and a cave runt! What use are they! Eh? What use?"
+   ]
+  },
+  {
+   "ork": "Shak",
+   "en": "Live, household, building",
+   "zh": "生活、家户、建筑",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Shokka",
+   "en": "Shokk attack gun",
+   "zh": "电击攻击枪",
+   "freq": 2,
+   "examples": [
+    "Dat’s da shokka, right? When yoo’z goin’ fast enuff, you hit da shokka, and den da shokkjump happens. Or sometimes it don’t happen,"
+   ]
+  },
+  {
+   "ork": "Shuv",
+   "en": "Build, construct, create",
+   "zh": "建造、构建、创造",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Skab",
+   "en": "Traitor, weak, unreliable",
+   "zh": "叛徒、懦弱的、不可靠的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Skar",
+   "en": "Wound, trench, crater, cutting weapon",
+   "zh": "伤口、壕沟、弹坑、切割武器",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Skraga",
+   "en": "Skarboy, veteran",
+   "zh": "疤小子（兽人老兵）",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Skum",
+   "en": "The enemy",
+   "zh": "敌人",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Slag",
+   "en": "Planet, settlement, stronghold",
+   "zh": "行星、定居点、要塞",
+   "freq": 1,
+   "examples": []
+  },
+  {
+   "ork": "Slug",
+   "en": "Ammo, bullet, shell",
+   "zh": "弹药、子弹、炮弹",
+   "freq": 3,
+   "examples": [
+    "Then we’re already there. I’ll get the lads to unpen the squigs now.’ Fuggrak took a slug of the soup and pulled a face."
+   ]
+  },
+  {
+   "ork": "Smak",
+   "en": "Stop, no further",
+   "zh": "停止、不再前进",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Snaga",
+   "en": "Sting, stab, wild beast, snake",
+   "zh": "蛰刺、刺伤、野兽、蛇",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Snik",
+   "en": "Cut, kill, slay, execute, assassinate",
+   "zh": "砍、杀、处决、暗杀",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Snot",
+   "en": "Snotling, mischief, little, numerous",
+   "zh": "鼻涕精、恶作剧、小、众多",
+   "freq": 1,
+   "examples": []
+  },
+  {
+   "ork": "Spikee",
+   "en": "Horn",
+   "zh": "角",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Squig",
+   "en": "Squig, food, eat, supplies, useful",
+   "zh": "斯奎格（兽人宠物）、食物、吃、补给、有用的",
+   "freq": 137,
+   "examples": [
+    "Don’t have to outrun no cave squig,",
+    "No. The squig crunched up his skull."
+   ]
+  },
+  {
+   "ork": "Stash",
+   "en": "Hide, conceal, secret",
+   "zh": "藏匿、隐藏、秘密",
+   "freq": 3,
+   "examples": [
+    "He’s been hoarding! He’s got a massive stash of fleshrooms! His zogging squig bit me fingers off!’ Snotruk waved his bandaged hand around. Blood spotted the floor of the runtcave.",
+    "Boss! He’s been hoarding fleshrooms, down there in the big cave. I followed one of his gang, he had a stash there in a secret hole. I figured it all out, me. I did!"
+   ]
+  },
+  {
+   "ork": "Stomp",
+   "en": "Boot, Stormboy, drill, march",
+   "zh": "靴子、风暴小子、操练、行军",
+   "freq": 17,
+   "examples": [
+    "So we’re all gonna stomp da humies, an’ take dere tek,",
+    "STOMP…’ It didn’t break. Instead, it pounced on the MekaGargant like a gargantuan squig upon its prey."
+   ]
+  },
+  {
+   "ork": "Stud",
+   "en": "Bionik bit, cybernetics",
+   "zh": "仿生零件、控制义体",
+   "freq": 3,
+   "examples": [
+    "The servitor that brought Xotal’s tank in. After Biter went to help it clamp the wheels, they put their hands on it. They must’ve snatched the clearance stud from it, and kept hold of it ’til we were gone."
+   ]
+  },
+  {
+   "ork": "Stunti",
+   "en": "Squat",
+   "zh": "矮人（斯夸特）",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Teef",
+   "en": "Wealth, tribute",
+   "zh": "财富、贡品",
+   "freq": 32,
+   "examples": [
+    "Well, Mork bite me,’ Da Meklord whistled through his teef.",
+    "Five teef then, I'll borrer the rest from Ferdugh. 'Is 'ot squig concession is makin"
+   ]
+  },
+  {
+   "ork": "Thug",
+   "en": "Guard, minder, henchman",
+   "zh": "卫兵、保镖、打手",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Tin",
+   "en": "Robot, Tinboy",
+   "zh": "机器人、锡皮小子",
+   "freq": 3,
+   "examples": []
+  },
+  {
+   "ork": "Trakta",
+   "en": "Magnet",
+   "zh": "磁铁",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Tuf",
+   "en": "Old, ancient",
+   "zh": "古老的、远古的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Ug",
+   "en": "By, with, from, to, of",
+   "zh": "由、与、从、到、的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Ulik",
+   "en": "Spaceship",
+   "zh": "太空船",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Unki",
+   "en": "Big Boy, muscle",
+   "zh": "大块头、肌肉",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Urd",
+   "en": "Swarm, lots of, herd",
+   "zh": "虫群、大量、兽群",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Urty",
+   "en": "Pain, medical attention",
+   "zh": "疼痛、医疗救治",
+   "freq": 2,
+   "examples": [
+    "Tried to get me gobboes to learn it, but can dey? Mork’s ’urty bits no dey cannot. Idiots.’ He fell to grumbling to himself awhile in a mixture of languages. He stirred his wine with a long jewelled finger. He was drunk and becoming maudlin."
+   ]
+  },
+  {
+   "ork": "Uz",
+   "en": "Sun, yellow, hot, thirst, dry, fire, daytime",
+   "zh": "太阳、黄色、炎热、口渴、干燥、火、白天",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Villun",
+   "en": "Freebooter, outlaw, mercenary",
+   "zh": "自由海盗、亡命徒、雇佣兵",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Vrum",
+   "en": "Bike",
+   "zh": "摩托车",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Waa",
+   "en": "Warband, tribe of, watch out",
+   "zh": "战团、部落、当心",
+   "freq": 1,
+   "examples": []
+  },
+  {
+   "ork": "Warp",
+   "en": "Space",
+   "zh": "亚空间、太空",
+   "freq": 41,
+   "examples": [
+    "Tried to open too big a warp-hole. Took part of the ship.",
+    "Well, dey leave tracks behind in da warp. Sorta like squig trails, only nufﬁn’ like dat,’ Da Bofﬁn explained."
+   ]
+  },
+  {
+   "ork": "Wazza",
+   "en": "Speed, cult of speed",
+   "zh": "速度、速度崇拜",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Wizza",
+   "en": "Fall, shell, bomb",
+   "zh": "坠落、炮弹、炸弹",
+   "freq": 3,
+   "examples": [
+    "Wizza! Get up dere an’ help wiv da pedals!"
+   ]
+  },
+  {
+   "ork": "Wort",
+   "en": "Fungas",
+   "zh": "真菌",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Wurr",
+   "en": "Weird, strange",
+   "zh": "怪异的、奇怪的",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Z or Az",
+   "en": "Plural ending",
+   "zh": "复数词尾",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Zod",
+   "en": "Blue",
+   "zh": "蓝色",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Zog",
+   "en": "Go away, wander off, lost, no good",
+   "zh": "走开、游荡、迷失、没用",
+   "freq": 9,
+   "examples": []
+  },
+  {
+   "ork": "Goffs",
+   "en": "Goff clan",
+   "zh": "高夫氏族",
+   "freq": 11,
+   "examples": [
+    "What about Ghazghkull’s old clan, the Goffs?"
+   ]
+  },
+  {
+   "ork": "Bad Moons",
+   "en": "Bad Moons clan",
+   "zh": "恶月氏族",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Evil Sunz",
+   "en": "Evil Sunz clan",
+   "zh": "邪日氏族",
+   "freq": 0,
+   "examples": [
+    "There were six ork clans on Urk, yes? And the conquering of the Deathskulls and the Evil Sunz left four?",
+    "Dere’s a lot of ’em down dere. Da red-robe types, da ones what look like Evil Sunz, but squishier.’ A bubble of laughter ran through the assembled nobs, save for the Evil Sunz present, who were doing their best to look like they weren’t glowering."
+   ]
+  },
+  {
+   "ork": "Death Skulls",
+   "en": "Death Skulls clan",
+   "zh": "死亡骷髅氏族",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Blood-Axes",
+   "en": "Blood Axes clan",
+   "zh": "血斧氏族",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Snake-Bites",
+   "en": "Snakebites clan",
+   "zh": "蛇咬氏族",
+   "freq": 0,
+   "examples": []
+  },
+  {
+   "ork": "Boyz",
+   "en": "Ork boyz, soldiers",
+   "zh": "小子（兽人士兵）",
+   "freq": 88,
+   "examples": [
+    "Just him, or all his boyz as well?",
+    "C’mon, boyz, we’ve got ’em on da run!"
+   ]
+  },
+  {
+   "ork": "Nobz",
+   "en": "Ork nobz, veterans",
+   "zh": "贵族小子（兽人老兵）",
+   "freq": 4,
+   "examples": []
+  },
+  {
+   "ork": "Stormboyz",
+   "en": "Stormboyz",
+   "zh": "风暴小子",
+   "freq": 9,
+   "examples": [
+    "I reckon da humies’ll get some of dere gitz up dere to shoot down at us, so we’ll need da stormboyz to go an’ clobber ’em, maybe a coupla strafing runs from da fighta-bommas…"
+   ]
+  },
+  {
+   "ork": "Painboyz",
+   "en": "Painboyz, Ork doctors",
+   "zh": "痛医小子（兽人医生）",
+   "freq": 2,
+   "examples": []
+  },
+  {
+   "ork": "Mekboyz",
+   "en": "Mekboyz, Ork engineers",
+   "zh": "机械小子（兽人工匠）",
+   "freq": 6,
+   "examples": [
+    "Dese are humie mekboyz, so dey prob’ly came from a humie mekboy planet, where dere’s loadsa shiny tek Da Meklord can nab."
+   ]
+  },
+  {
+   "ork": "Weirdboyz",
+   "en": "Weirdboyz, Ork psykers",
+   "zh": "怪奇小子（兽人灵能者）",
+   "freq": 2,
+   "examples": []
+  },
+  {
+   "ork": "Runtherdz",
+   "en": "Runtherdz, Ork beastmasters",
+   "zh": "牧群小子（兽人驯兽师）",
+   "freq": 1,
+   "examples": []
+  },
+  {
+   "ork": "Madboyz",
+   "en": "Madboyz",
+   "zh": "疯狂小子",
+   "freq": 1,
+   "examples": [
+    "I ain’t takin’ dat from some git wot’s dressed like a whole mob of madboyz! I’ll–"
+   ]
+  },
+  {
+   "ork": "Grots",
+   "en": "grots (pl.)",
+   "zh": "格罗特们",
+   "cat": "生物",
+   "freq": 150,
+   "examples": [
+    "Who left dis buncha grots here?",
+    "The grots were frightened of it,"
+   ]
+  },
+  {
+   "ork": "Humie",
+   "en": "humie / human",
+   "zh": "人类",
+   "cat": "种族",
+   "freq": 152,
+   "examples": [
+    "It’s under da humie city? Where?",
+    "Looks like a humie mekboy place,"
+   ]
+  },
+  {
+   "ork": "Humies",
+   "en": "humies (pl.)",
+   "zh": "人类们",
+   "cat": "种族",
+   "freq": 162,
+   "examples": [
+    "How do humies make more humies?",
+    "Ah, but humies die easier dan we do,"
+   ]
+  },
+  {
+   "ork": "Mork",
+   "en": "Mork, god of brutality",
+   "zh": "莫克(暴力之神)",
+   "cat": "神明",
+   "freq": 108,
+   "examples": [
+    "He’s been sent by Gork an’ Mork!",
+    "Oh, Mork help me, I hit somefing!"
+   ]
+  },
+  {
+   "ork": "Gork",
+   "en": "Gork, god of cunning",
+   "zh": "哥克(狡诈之神)",
+   "cat": "神明",
+   "freq": 93,
+   "examples": [
+    "He’s been sent by Gork an’ Mork!",
+    "I have favour of Gork!’ Gurg screamed."
+   ]
+  },
+  {
+   "ork": "Gork And Mork",
+   "en": "Gork and Mork, Ork twin gods",
+   "zh": "哥克和莫克(双子神)",
+   "cat": "神明",
+   "freq": 48,
+   "examples": [
+    "Gork and Mork speaks to you, does they?",
+    "You tell Gork and Mork I’ll be alright without them,"
+   ]
+  },
+  {
+   "ork": "Gorkamorka",
+   "en": "Gorkamorka",
+   "zh": "哥克莫尔卡(双神/兽人球赛)",
+   "cat": "神明",
+   "freq": 6,
+   "examples": [
+    "A facet of Gorkamorka.’ He hesitated.",
+    "Perhaps, Naaima. Gorkamorka was ever profligate with his power, bestowing it on every creature to draw his blood. But then, one cannot expect much in the way of sense from the personification of destruction."
+   ]
+  },
+  {
+   "ork": "Waaagh",
+   "en": "Waaagh! war-cry & energy",
+   "zh": "瓦加(战吼/战争能量)",
+   "cat": "概念",
+   "freq": 87,
+   "examples": [
+    "Grom started his Waaagh! here, didn’t he?",
+    "Thinking of having your own Waaagh!, boss?"
+   ]
+  },
+  {
+   "ork": "Warboss",
+   "en": "Warboss",
+   "zh": "大军阀",
+   "cat": "职位",
+   "freq": 66,
+   "examples": [
+    "Yes, commissar! Their warboss was",
+    "Da problem where you’re da warboss,"
+   ]
+  },
+  {
+   "ork": "Big Boss",
+   "en": "Big Boss",
+   "zh": "大军阀头目",
+   "cat": "职位",
+   "freq": 35,
+   "examples": [
+    "We gotta take dis git to da big boss, even if it ain’t dead.",
+    "I’m Ufthak Blackhawk, an’ I’m da big boss around ’ere.’ He straightened up again."
+   ]
+  },
+  {
+   "ork": "Squigs",
+   "en": "squigs (pl.)",
+   "zh": "沙格们",
+   "cat": "生物",
+   "freq": 55,
+   "examples": [
+    "You think it might wake the squigs?",
+    "Both of yoo zoggin’ grots should go an’ herd squigs!"
+   ]
+  },
+  {
+   "ork": "Choppa",
+   "en": "Choppa, close-combat axe",
+   "zh": "大砍刀",
+   "cat": "武器",
+   "freq": 52,
+   "examples": [
+    "No. But I got a choppa. Will that do?",
+    "Nuffin’ to do wiv me.’ He shrugged the power choppa off his shoulder."
+   ]
+  },
+  {
+   "ork": "Choppas",
+   "en": "Choppas (pl.)",
+   "zh": "大砍刀们",
+   "cat": "武器",
+   "freq": 13,
+   "examples": [
+    "I’ve warned you gits before – choppas and sluggas only. Otherwise the recoil will slam you off course. Anyone else got anythin’ they want to show me?’ A couple of rokkit launchers clattered to the ground.",
+    "Yeah.’ The nob’s horned helmet poked out around the slabs of metal welded onto the side of the vehicle in an attempt to give the occupants some sort of shelter from gunfire until they could get into a position to jump out and apply their choppas to the enemy."
+   ]
+  },
+  {
+   "ork": "Gitz",
+   "en": "gitz (pl.)",
+   "zh": "崽子们",
+   "cat": "称呼",
+   "freq": 23,
+   "examples": [
+    "What ’appened to you gitz? Got lost?",
+    "See, some uvver gitz got ’ere first,"
+   ]
+  },
+  {
+   "ork": "Dakka",
+   "en": "Dakka, volume of fire",
+   "zh": "哒咔火力",
+   "cat": "武器",
+   "freq": 22,
+   "examples": [
+    "Nuffink’s gone froo da gate from dis side, uvver dan some dakka,",
+    "But we ain’t got no more dakka!’ Ufthak wrinkled his nose at him."
+   ]
+  },
+  {
+   "ork": "Trukk",
+   "en": "Trukk",
+   "zh": "兽人卡车",
+   "cat": "载具",
+   "freq": 14,
+   "examples": [
+    "Yoo wrecked me trukk. I liked dat trukk,",
+    "Da git owes me a new trukk.’ He pointed at a light that had just started flashing urgently on one of the control panels."
+   ]
+  },
+  {
+   "ork": "Runtherd",
+   "en": "Runtherd, herds grots/squigs",
+   "zh": "放牧员",
+   "cat": "职位",
+   "freq": 16,
+   "examples": [
+    "I said dat Gork an’ Mork talk to me, didn’t I? I said I hear dere voices! Look at dis! We just killed a runtherd, and nuffin’ bad’s happenin",
+    "Leave da orks?!’ exclaimed the grot without the tip of his nose, looking around in horror as though a runtherd was about to emerge from the shadows, bellowing with rage and swinging a grot lash."
+   ]
+  },
+  {
+   "ork": "Squiggoth",
+   "en": "Squiggoth, giant beast",
+   "zh": "巨型沙格",
+   "cat": "生物",
+   "freq": 12,
+   "examples": [
+    "He ain’t a zoggin’ squiggoth, is ’e?",
+    "If it looks like a squiggoth, an’ it smells like a squiggoth…’ Mogrot began menacingly. He drew himself up, ﬁngering the activation switch on his chain-choppa."
+   ]
+  },
+  {
+   "ork": "Painboy",
+   "en": "Painboy, Ork medic",
+   "zh": "兽医",
+   "cat": "职位",
+   "freq": 10,
+   "examples": [
+    "Not till I can get my injektors straightened out. Don’t you have a painboy who sees to your squigs anyway? Where is he at?",
+    "During the fight, when that so-called painboy of yours screwed up his stimms, I think he might have injekted some toxin into the big squig. Must have transferred, from spit or blood or somethin"
+   ]
+  },
+  {
+   "ork": "Slugga",
+   "en": "Slugga, Ork pistol",
+   "zh": "沙枪",
+   "cat": "武器",
+   "freq": 16,
+   "examples": [
+    "No, but it might be if you don’t get a move on. Kill it now and you can keep its slugga. Looks about your size.",
+    "You fink you got a chance against me? Against Ufthak Gargantsmasha?’ Two out of the three he’d knocked into a pile got back to their feet, only for Mogrot to hit them from the side in a whirlwind of choppa cuts and slugga blasts."
+   ]
+  },
+  {
+   "ork": "Weirdboy",
+   "en": "Weirdboy, psychic Ork",
+   "zh": "灵能小子",
+   "cat": "职位",
+   "freq": 15,
+   "examples": [
+    "Now, I ain’t sayin’ I’m a weirdboy wot’s gonna start spittin’ out propha-sees, or anyfing like dat. But I get glimpses of da gods’ intentions.",
+    "An’ also one of his spannerz wot no one likes, an’ a shokk attack gun, an’ a weirdboy wot ain’t exploded anyone’s head recently. I am gettin’ froo dat git!"
+   ]
+  },
+  {
+   "ork": "Stikkbomb",
+   "en": "Stikkbomb",
+   "zh": "投弹",
+   "cat": "武器",
+   "freq": 11,
+   "examples": [
+    "Wot?’ he demanded, coming up alongside Deffrow. The other ork pointed with the few fingers that remained on his right hand, having blown most of them off by hitting a humie with a stikkbomb."
+   ]
+  },
+  {
+   "ork": "Stikkbombs",
+   "en": "Stikkbombs (pl.)",
+   "zh": "投弹们",
+   "cat": "武器",
+   "freq": 3,
+   "examples": []
+  },
+  {
+   "ork": "Big Mek",
+   "en": "Big Mek",
+   "zh": "大机械师",
+   "cat": "职位",
+   "freq": 11,
+   "examples": [
+    "The Mighty and Great and Wise and Fighty Big Mek Ironskull greets you,",
+    "But dat’s just a part of da Tekwaaagh!, see? Da rest of ’em are out dere somewhere, led by Da Meklord, Da Biggest Big Mek. He’s been givin’ da orders for as long as I’ve been in da Waaagh!, an’ to be honest,"
+   ]
+  },
+  {
+   "ork": "Warbiker",
+   "en": "Warbiker",
+   "zh": "战轮骑手",
+   "cat": "职位",
+   "freq": 5,
+   "examples": []
+  },
+  {
+   "ork": "Deff",
+   "en": "deff, bad/awful",
+   "zh": "糟透",
+   "cat": "形容词",
+   "freq": 6,
+   "examples": [
+    "Nizkwik, show dis one wot to do. I’m gonna talk to Da Meklord.’ Snaggi watched the massive ork thud away, each step like a Deff Dread’s, then turned his attention to the other grot.",
+    "Alright den. Let’s do dis.’ Mag wrenched his malfunctioning kustom shoota off through sheer brute force, then picked up what turned out to be the severed arm of a Deff Dread, which he wielded like a club. Uzbrag nodded at him, and they charged."
+   ]
+  },
+  {
+   "ork": "Deffkilla",
+   "en": "Deffkilla Wartrike",
+   "zh": "疯砍王",
+   "cat": "职位",
+   "freq": 2,
+   "examples": []
+  },
+  {
+   "ork": "Mekaniak",
+   "en": "Mekaniak",
+   "zh": "机械狂",
+   "cat": "称呼",
+   "freq": 2,
+   "examples": []
+  },
+  {
+   "ork": "Meganob",
+   "en": "Meganob, big Ork warrior",
+   "zh": "巨牛",
+   "cat": "称呼",
+   "freq": 1,
+   "examples": []
+  },
+  {
+   "ork": "Skarsnik",
+   "en": "Skarsnik, Bad Moons Warboss",
+   "zh": "斯卡斯尼克",
+   "cat": "人名",
+   "freq": 111,
+   "examples": [
+    "Skarsnik”. He said that, he said Skarsnik!",
+    "Why don’t we just go and get Skarsnik now?"
+   ]
+  },
+  {
+   "ork": "Ghazghkull",
+   "en": "Ghazghkull, Prophet of Waaagh",
+   "zh": "加兹库勒",
+   "cat": "人名",
+   "freq": 127,
+   "examples": [
+    "Ghazghkull is on the move again,",
+    "Because Ghazghkull said so, right?"
+   ]
+  },
+  {
+   "ork": "Grotsnik",
+   "en": "Grotsnik da Mad Dok",
+   "zh": "格罗茨尼克",
+   "cat": "人名",
+   "freq": 99,
+   "examples": [
+    "Yeah, it was.’ Grotsnik smiled.",
+    "Yeah, I suppose.’ Grotsnik shrugged."
+   ]
+  },
+  {
+   "ork": "Thraka",
+   "en": "Thraka",
+   "zh": "斯拉卡",
+   "cat": "人名",
+   "freq": 15,
+   "examples": [
+    "I want to know Ghazghkull Mag Uruk Thraka,",
+    "You are speakin’ of Ghazghkull Mag Uruk Thraka, Da Warlord of Warlords. His place is wherever he chooses to stand, his throne wherever he chooses to sit."
+   ]
+  },
+  {
+   "ork": "Gazrot",
+   "en": "Gazrot",
+   "zh": "加兹罗特",
+   "cat": "人名",
+   "freq": 8,
+   "examples": [
+    "I killed Gazrot Goresnappa when I dropped da Gargant head on him! I killed Zukrod da runtherd wiv his own grabba stikk! Gork an’ Mork have spoken to me, an’ told me dat I’m gonna be Da Grotboss!’ He pointed behind him at the huge arc of the skrawniez’ gate."
+   ]
+  }
+ ],
+ "ch2ork": {
+  "我": "Gob",
+  "我们": "Waa",
+  "你": "Ooman",
+  "他": "Git",
+  "它": "Squig",
+  "吃": "Gob",
+  "喝": "Gob",
+  "要": "Naz",
+  "想": "Naz",
+  "去": "Rukk",
+  "来": "Rukk",
+  "打": "Snik",
+  "杀": "Snik",
+  "攻击": "Daka",
+  "进攻": "Rukk",
+  "战斗": "Daka",
+  "射击": "Daka",
+  "建造": "Shuv",
+  "修理": "Mek",
+  "制造": "Mek",
+  "寻找": "Grub",
+  "藏": "Stash",
+  "隐藏": "Stash",
+  "听": "Lug",
+  "看": "Kop",
+  "抓": "Kop",
+  "停止": "Smak",
+  "买": "Ripoff",
+  "卖": "Ripoff",
+  "逃跑": "Zog",
+  "食物": "Fung",
+  "东西": "Squig",
+  "肉": "Gutz",
+  "武器": "Daka",
+  "枪": "Daka",
+  "大炮": "Kanon",
+  "车": "Kart",
+  "摩托": "Vrum",
+  "船": "Kroozer",
+  "飞船": "Ulik",
+  "城市": "Dur",
+  "堡垒": "Dur",
+  "基地": "Dur",
+  "家": "Shak",
+  "建筑": "Shak",
+  "钱": "Teef",
+  "财富": "Teef",
+  "黄金": "Naz",
+  "血": "Gor",
+  "头": "Kop",
+  "角": "Spikee",
+  "骨头": "Gut",
+  "石头": "Gut",
+  "火": "Uz",
+  "太阳": "Uz",
+  "月亮": "Naz",
+  "夜晚": "Gof",
+  "白天": "Uz",
+  "金属": "Gof",
+  "科技": "Mek",
+  "机械": "Mek",
+  "医生": "Painboyz",
+  "工程师": "Mekboyz",
+  "士兵": "Boyz",
+  "首领": "Boss",
+  "军官": "Nob",
+  "老兵": "Nobz",
+  "敌人": "Skum",
+  "叛徒": "Skab",
+  "朋友": "Grod",
+  "部落": "Waa",
+  "氏族": "Waa",
+  "兽人": "Orky",
+  "人类": "Ooman",
+  "灵族": "Panzee",
+  "泰伦": "Bugeye",
+  "机器人": "Tin",
+  "矮人": "Stunti",
+  "野猪": "Grunta",
+  "宠物": "Squig",
+  "真菌": "Wort",
+  "大": "Garg",
+  "巨大": "Garg",
+  "小": "Runt",
+  "强": "Bad",
+  "强壮": "Bad",
+  "勇猛": "Bad",
+  "邪恶": "Bad",
+  "好": "Orky",
+  "坏": "Bad",
+  "快": "Wazza",
+  "速度": "Wazza",
+  "慢": "Tuf",
+  "老": "Tuf",
+  "古老": "Tuf",
+  "野性": "Mor",
+  "凶猛": "Mor",
+  "聪明": "Mek",
+  "狡猾": "Grub",
+  "愚蠢": "Naff",
+  "倒霉": "Nurd",
+  "疼": "Urty",
+  "痛": "Urty",
+  "危险": "Lurk",
+  "当心": "Lurk",
+  "红": "Gor",
+  "蓝": "Zod",
+  "绿": "Orky",
+  "黑": "Gof",
+  "白": "Naz",
+  "黄": "Uz",
+  "棕": "Bog",
+  "多": "Ordz",
+  "少": "Naff",
+  "不": "Naa",
+  "没有": "Naa",
+  "和": "Ug",
+  "与": "Ug",
+  "的": "Og",
+  "为": "Og",
+  "在": "Shak",
+  "向": "Rukk",
+  "对": "Rukk",
+  "从": "Ug",
+  "到": "Ug",
+  "由": "Ug",
+  "零": "0",
+  "一": "1",
+  "二": "2",
+  "三": "3",
+  "四": "4",
+  "五": "5",
+  "很多": "Lots",
+  "许多": "Ordz",
+  "神": "Gork",
+  "卡车": "Trukk",
+  "军医": "Painboy",
+  "灵能者": "Weirdboy",
+  "砍刀": "Choppa",
+  "手枪": "Slugga",
+  "投弹": "Stikkbomb",
+  "放牧员": "Runtherd",
+  "火力": "Dakka",
+  "大军阀": "Warboss",
+  "大老板": "Big Boss",
+  "机械师": "Mek",
+  "战吼": "Waaagh",
+  "巨兽": "Squiggoth",
+  "沙格兽": "Squiggoth",
+  "糟糕": "Deff",
+  "老大": "Boss",
+  "打仗老大": "Warboss",
+  "大头目": "Warboss",
+  "战争头目": "Warboss",
+  "战争首领": "Warboss",
+  "大只佬": "Big Boss",
+  "绿皮": "Ork",
+  "欧克": "Ork",
+  "欧克兽人": "Ork",
+  "搞哥": "Gork",
+  "毛哥": "Mork",
+  "搞哥和毛哥": "Gork and Mork",
+  "搞哥毛哥": "Gork and Mork",
+  "小子": "Boyz",
+  "屁精": "Grot",
+  "格罗特": "Grot",
+  "史古格": "Squig",
+  "大砍刀": "Choppa",
+  "战斗卡车": "Trukk",
+  "技术小子": "Mek",
+  "绿潮": "Waaagh",
+  "头头": "Nob",
+  "这": "Dis",
+  "那": "Dat",
+  "这个": "Dis",
+  "那个": "Dat",
+  "男孩": "Boyz",
+  "男孩们": "Boyz"
+ },
+ "ork2zh": {
+  "bad'un": "叛徒、被放逐者",
+  "bad": "邪恶的、坏的；勇猛的、强壮坚韧的",
+  "bark": "嗓音、命令、呼喊",
+  "beekee": "陆战队员（星际战士）",
+  "blitz": "入侵、毁灭",
+  "bog": "棕色",
+  "bonk": "用头撞、决斗",
+  "boss": "首领、军官、兽人头目、军阀",
+  "bugeye": "异形、基因窃取者、泰伦虫族",
+  "daka": "攻击、吵闹的武器、射击、战斗",
+  "dreg": "摧毁、撕裂、切碎、拆解",
+  "duff": "击败、痛打、惩戒",
+  "dur": "堡垒、要塞、城市、装甲",
+  "duruk": "力场",
+  "eadbanga": "怪奇小子（兽人灵能者）",
+  "fing": "变异体",
+  "flash": "旗帜、徽章",
+  "fung": "掉落、食物",
+  "garg": "巨大、庞大、可怕、吵闹、强大",
+  "gargant": "泰坦、巨型机器人",
+  "git": "敌人、捣蛋鬼、讨厌鬼",
+  "gob": "嘴、吃、喝、插嘴",
+  "gof": "好战的、带尖刺的、金属、黑色、夜晚",
+  "gog": "神、力量",
+  "gor": "血、红色、屠杀、伤口",
+  "grim": "冷酷无情、勇武、面孔、危险",
+  "grod": "最好的朋友或最喜爱的敌人",
+  "grot": "格雷钦（小兵哥布林）、仆从、奴隶",
+  "grub": "狡猾、寻找、挖掘、藏匿",
+  "grunta": "野猪",
+  "gubbinz": "引擎、机械装置",
+  "gut": "死亡、骨头、头骨、岩石、白色",
+  "gutz": "血肉、内脏、引擎、耐力",
+  "kan": "无畏机甲",
+  "kanon": "大炮、火炮、加农炮",
+  "kart": "载具、车辆",
+  "kop": "头、头盔、山丘、抓住、看见",
+  "kroozer": "舰船、船",
+  "krump": "噪音、放大",
+  "lug": "听、倾听、耳环、顾问",
+  "lurk": "危险、当心",
+  "manik": "疯狂的",
+  "mek": "聪明的、技术、机械的",
+  "miff": "错误、错误的位置、锡皮小子",
+  "mob": "战术小队、编队",
+  "mor": "野性的、凶猛的、古老的",
+  "naa": "不、否定前缀、非",
+  "naff": "瘦弱的、无用的、不称职的",
+  "nar": "家族、单位、指挥部、船员",
+  "naz": "月亮、白色、闪耀、光、财富",
+  "nob": "贵族、权威、高阶",
+  "nosh": "盛宴、战利品、掠夺",
+  "nurd": "倒霉的、不幸的",
+  "og": "属于、为……所有、归……所有",
+  "ooman": "人类",
+  "ordz": "许多、大量",
+  "orky": "兽人、兽人文明、好的、绿色",
+  "panzee": "灵族（艾达）",
+  "razza": "游乐场、娱乐集会",
+  "ripoff": "买、卖、商人、拍卖",
+  "rokk": "摇滚（高夫摇滚乐）",
+  "rukk": "攻击、冲锋",
+  "runt": "矮小、流鼻涕的、格雷钦小兵",
+  "shak": "生活、家户、建筑",
+  "shokka": "电击攻击枪",
+  "shuv": "建造、构建、创造",
+  "skab": "叛徒、懦弱的、不可靠的",
+  "skar": "伤口、壕沟、弹坑、切割武器",
+  "skraga": "疤小子（兽人老兵）",
+  "skum": "敌人",
+  "slag": "行星、定居点、要塞",
+  "slug": "弹药、子弹、炮弹",
+  "smak": "停止、不再前进",
+  "snaga": "蛰刺、刺伤、野兽、蛇",
+  "snik": "砍、杀、处决、暗杀",
+  "snot": "鼻涕精、恶作剧、小、众多",
+  "spikee": "角",
+  "squig": "斯奎格（兽人宠物）、食物、吃、补给、有用的",
+  "stash": "藏匿、隐藏、秘密",
+  "stomp": "靴子、风暴小子、操练、行军",
+  "stud": "仿生零件、控制义体",
+  "stunti": "矮人（斯夸特）",
+  "teef": "财富、贡品",
+  "thug": "卫兵、保镖、打手",
+  "tin": "机器人、锡皮小子",
+  "trakta": "磁铁",
+  "tuf": "古老的、远古的",
+  "ug": "由、与、从、到、的",
+  "ulik": "太空船",
+  "unki": "大块头、肌肉",
+  "urd": "虫群、大量、兽群",
+  "urty": "疼痛、医疗救治",
+  "uz": "太阳、黄色、炎热、口渴、干燥、火、白天",
+  "villun": "自由海盗、亡命徒、雇佣兵",
+  "vrum": "摩托车",
+  "waa": "战团、部落、当心",
+  "warp": "亚空间、太空",
+  "wazza": "速度、速度崇拜",
+  "wizza": "坠落、炮弹、炸弹",
+  "wort": "真菌",
+  "wurr": "怪异的、奇怪的",
+  "z or az": "复数词尾",
+  "zod": "蓝色",
+  "zog": "走开、游荡、迷失、没用",
+  "goffs": "高夫氏族",
+  "bad moons": "恶月氏族",
+  "evil sunz": "邪日氏族",
+  "death skulls": "死亡骷髅氏族",
+  "blood-axes": "血斧氏族",
+  "snake-bites": "蛇咬氏族",
+  "boyz": "小子（兽人士兵）",
+  "nobz": "贵族小子（兽人老兵）",
+  "stormboyz": "风暴小子",
+  "painboyz": "痛医小子（兽人医生）",
+  "mekboyz": "机械小子（兽人工匠）",
+  "weirdboyz": "怪奇小子（兽人灵能者）",
+  "runtherdz": "牧群小子（兽人驯兽师）",
+  "madboyz": "疯狂小子",
+  "grots": "格罗特们",
+  "humie": "人类",
+  "humies": "人类们",
+  "mork": "莫克(暴力之神)",
+  "gork": "哥克(狡诈之神)",
+  "gork and mork": "哥克和莫克(双子神)",
+  "gorkamorka": "哥克莫尔卡(双神/兽人球赛)",
+  "waaagh": "瓦加(战吼/战争能量)",
+  "warboss": "大军阀",
+  "big boss": "大军阀头目",
+  "squigs": "沙格们",
+  "choppa": "大砍刀",
+  "choppas": "大砍刀们",
+  "gitz": "崽子们",
+  "dakka": "哒咔火力",
+  "trukk": "兽人卡车",
+  "runtherd": "放牧员",
+  "squiggoth": "巨型沙格",
+  "painboy": "兽医",
+  "slugga": "沙枪",
+  "weirdboy": "灵能小子",
+  "stikkbomb": "投弹",
+  "stikkbombs": "投弹们",
+  "big mek": "大机械师",
+  "warbiker": "战轮骑手",
+  "deff": "糟透",
+  "deffkilla": "疯砍王",
+  "mekaniak": "机械狂",
+  "meganob": "巨牛",
+  "skarsnik": "斯卡斯尼克",
+  "ghazghkull": "加兹库勒",
+  "grotsnik": "格罗茨尼克",
+  "thraka": "斯拉卡",
+  "gazrot": "加兹罗特",
+  "0": "零",
+  "1": "一",
+  "2": "二",
+  "3": "三",
+  "4": "四",
+  "5": "五",
+  "lots": "很多",
+  "ork": "绿皮",
+  "da": "那（冠词）",
+  "dat": "那",
+  "dat's": "那是",
+  "dis": "这",
+  "wot": "什么",
+  "wotcha": "什么",
+  "wher": "哪里",
+  "ya": "你",
+  "yaa": "你",
+  "yoo": "你",
+  "yer": "你的",
+  "yoor": "你的",
+  "dey": "他们",
+  "dem": "他们",
+  "dose": "那些",
+  "dem's": "他们的",
+  "dere": "那里",
+  "dere's": "there is",
+  "wiv": "用·和",
+  "wid": "用·和",
+  "an": "和",
+  "coz": "因为",
+  "cause": "因为",
+  "iz": "是",
+  "woz": "是（过去）",
+  "wuz": "是（过去）",
+  "ain't": "不是",
+  "dunno": "不知道",
+  "reckon": "认为",
+  "lotta": "很多",
+  "lotsa": "很多",
+  "nuff": "足够",
+  "gotta": "必须",
+  "hafta": "必须",
+  "gonna": "将要",
+  "comin": "来了",
+  "comin'": "来了",
+  "uf": " if",
+  "if": "如果",
+  "den": "然后",
+  "zen": "然后",
+  "moz": "更多",
+  "moar": "更多"
+ },
+ "drop_chars": [
+  "的",
+  "了",
+  "们",
+  "是",
+  "在",
+  "和",
+  "与",
+  "就",
+  "都",
+  "也",
+  "都",
+  "很",
+  "把",
+  "被",
+  "吗",
+  "呢",
+  "啊",
+  "吧",
+  "之",
+  "于",
+  "并",
+  "而",
+  "却",
+  "只",
+  "又",
+  "再",
+  "还",
+  "太",
+  "极",
+  "最",
+  "更",
+  "着",
+  "过"
+ ],
+ "grammar": [
+  {
+   "id": "imperative",
+   "name": "祈使句（动词开头）",
+   "form": "V + NP  —— 兽人语最常见句式",
+   "count": 15,
+   "examples": [
+    "Come back! Come back an’ fight! Grots ain’t dangerous!’ Something hit him in the back of the head, and then the ground loomed up and headbutted him in the face. OceanofPDF.com",
+    "Look, if freedom an’ glory was gonna be won froo cowardice an’ petty feevin’ den grots would already have it!",
+    "Kill my boyz, take my stuff, you ﬁnk you’re big enough to take Korruk da Great Red?’ He dropped his heavy jaw and roared with laughter. Ramus planted his reliquary into the metal between them."
+   ]
+  },
+  {
+   "id": "det_np",
+   "name": "限定词名词短语",
+   "form": "da/dis/dose + 兽人名词  —— 主语骨架",
+   "count": 88,
+   "examples": [
+    "da humies  e.g. So da humies don’t twig wot we’re up to. Dey’re what da humi",
+    "dat git  e.g. Wotcha doin’ wiv dat git?’ the head Disorderly demanded, poi",
+    "da git  e.g. We still gotta make da tunnel go where we want it to, an’ si"
+   ]
+  },
+  {
+   "id": "modal_verb",
+   "name": "情态缩写+动词",
+   "form": "gotta/hafta/wanna/gonna + V",
+   "count": 106,
+   "examples": [
+    "gonna + be ×9",
+    "gonna + get ×5",
+    "should + say ×3",
+    "gotta + be ×3"
+   ]
+  },
+  {
+   "id": "question",
+   "name": "疑问句（兽人语疑问词开头）",
+   "form": "wot/wher/who/… + 句子",
+   "count": 32,
+   "examples": [
+    "How do yoo know wot da gods want?’ someone sneered from the middle of the crowd. Snaggi’s eyes found him almost immediately: scrawny even by grot standards, with the tip of his nose missing.",
+    "Wotcha doin’ wiv dat git?’ the head Disorderly demanded, pointing at the spikie with one claw.",
+    "Who is the lucky target?’ Orikan smiled."
+   ]
+  },
+  {
+   "id": "verb_prep",
+   "name": "动词+介词搭配",
+   "form": "V + wiv/froo/to/…",
+   "count": 40,
+   "examples": [
+    "get out ×5",
+    "find out ×3",
+    "move on ×3",
+    "come to ×2"
+   ]
+  },
+  {
+   "id": "svo",
+   "name": "主谓宾骨架",
+   "form": "(det/ork-noun) V (ork-noun)",
+   "count": 214,
+   "examples": [
+    "to make a  e.g. Somefing’s pain?’ Ufthak repeated. He grabbed the grot that ",
+    "to get et  e.g. I wanted him to get et. He didn’t get et. I was going to reg",
+    "to get da  e.g. We’re gonna need to get da rest of da boyz up here, and have"
+   ]
+  }
+ ],
+ "top_nps": [
+  {
+   "np": "da humies",
+   "count": 21,
+   "example": "So da humies don’t twig wot we’re up to. Dey’re what da humies call a “destruction”.’ He raised his weapon and activated the power ﬁeld."
+  },
+  {
+   "np": "dat git",
+   "count": 6,
+   "example": "Wotcha doin’ wiv dat git?’ the head Disorderly demanded, pointing at the spikie with one claw."
+  },
+  {
+   "np": "da git",
+   "count": 6,
+   "example": "We still gotta make da tunnel go where we want it to, an’ since da git wiv da gun can’t see wot he’s shootin’ at, we need somefing else to do da targetin"
+  },
+  {
+   "np": "da waaagh",
+   "count": 6,
+   "example": "We’re smack in da middle of da Waaagh!, wiv a couple of runtherds behind us – we ain’t goin’ anywhere except froo dat portal. We gotta take dese fings slow,"
+  },
+  {
+   "np": "da warboss",
+   "count": 6,
+   "example": "Da problem where you’re da warboss,"
+  },
+  {
+   "np": "dis git",
+   "count": 4,
+   "example": "Where’re we takin’ dis git, anyway?’ Beez demanded, hauling backwards on the spikie’s head to drag it over a bit of rubble."
+  },
+  {
+   "np": "da humie",
+   "count": 4,
+   "example": "In da humie language, yoo’d call me Ufthak Blackhawk.’ The name was barely any smoother when rendered into mon-keigh sounds, but it was at least vaguely intelligible. Dhaemira stored it away for"
+  },
+  {
+   "np": "da boss",
+   "count": 4,
+   "example": "I fort da boss would want to know ’is squig was okay!"
+  },
+  {
+   "np": "da grot",
+   "count": 3,
+   "example": "It woz da grot!"
+  },
+  {
+   "np": "da warp",
+   "count": 3,
+   "example": "Dis,’ Da Bofﬁn said gleefully, ‘is da Warp Dekapitator. You know how humies choose where dey’re gonna ﬂy through da warp?"
+  },
+  {
+   "np": "dis fing",
+   "count": 3,
+   "example": "Yoo. Get out dere and find out why dere’s boyz landin’ on dis fing."
+  },
+  {
+   "np": "dose humies",
+   "count": 3,
+   "example": "Dey’ve prob’ly got a lot of interestin’ tek, cos dose humies tend to,"
+  },
+  {
+   "np": "dat fing",
+   "count": 2,
+   "example": "He’s not gonna get inside dat fing with a bunch of boyz an’ grots. Or not"
+  },
+  {
+   "np": "da boyz",
+   "count": 2,
+   "example": "We’re gonna need to get da rest of da boyz up here, and have ’em hang around da Gargants,"
+  },
+  {
+   "np": "uvver gitz",
+   "count": 2,
+   "example": "See, some uvver gitz got ’ere first,"
+  }
+ ],
+ "top_svos": [
+  {
+   "triple": "to make a",
+   "count": 2,
+   "example": "Somefing’s pain?’ Ufthak repeated. He grabbed the grot that had been cowering behind his leg, which tried to make a break for freedom far too late and was snared by a hand as big as it was."
+  },
+  {
+   "triple": "to get et",
+   "count": 2,
+   "example": "I wanted him to get et. He didn’t get et. I was going to regret that, oh yes I was Bickrystad me old mucker. Rule free, y’see, always have another plan what can go if your first plans go wrong."
+  },
+  {
+   "triple": "to get da",
+   "count": 2,
+   "example": "We’re gonna need to get da rest of da boyz up here, and have ’em hang around da Gargants,"
+  },
+  {
+   "triple": "gonna stomp da",
+   "count": 2,
+   "example": "So we’re all gonna stomp da humies, an’ take dere tek,"
+  },
+  {
+   "triple": "an take dere",
+   "count": 2,
+   "example": "So we’re all gonna stomp da humies, an’ take dere tek,"
+  },
+  {
+   "triple": "to go round",
+   "count": 2,
+   "example": "Dat would be a shame, when dere’s so many humies to go round."
+  },
+  {
+   "triple": "a look at",
+   "count": 2,
+   "example": "What’s the matter? Your voice box playin’ up? I’ll have a look at it, if you like. No charge."
+  },
+  {
+   "triple": "they get so",
+   "count": 2,
+   "example": "Sometimes they get so caught up in their duties they forget themselves. I’m sure he didn’t mean any harm.’ The grot frowned."
+  },
+  {
+   "triple": "i get glimpses",
+   "count": 1,
+   "example": "Now, I ain’t sayin’ I’m a weirdboy wot’s gonna start spittin’ out propha-sees, or anyfing like dat. But I get glimpses of da gods’ intentions."
+  },
+  {
+   "triple": "dis git anyway",
+   "count": 1,
+   "example": "Where’re we takin’ dis git, anyway?’ Beez demanded, hauling backwards on the spikie’s head to drag it over a bit of rubble."
+  },
+  {
+   "triple": "dat git the",
+   "count": 1,
+   "example": "Wotcha doin’ wiv dat git?’ the head Disorderly demanded, pointing at the spikie with one claw."
+  },
+  {
+   "triple": "gotta take dis",
+   "count": 1,
+   "example": "We gotta take dis git to da big boss, even if it ain’t dead."
+  }
+ ],
+ "examples": {
+  "zh2ork": [
+   {
+    "zh": "就是这个门！",
+    "ork": "So dis gate!",
+    "page": 34
+   },
+   {
+    "zh": "它在人类城市下面？哪儿？",
+    "ork": "It's under da humie city? Where?",
+    "page": 34
+   },
+   {
+    "zh": "战争头目死了。战争头目万岁。",
+    "ork": "Da warboss is dead. Long live da warboss.",
+    "page": 33
+   },
+   {
+    "zh": "你杀了个兽人！是个放牧员！",
+    "ork": "Ya killed an ork! A runtherd!",
+    "page": 40
+   },
+   {
+    "zh": "那儿有一堆大军阀都想当战争头目",
+    "ork": "Dere's a bunch of big bosses wot all wanna be warboss",
+    "page": 38
+   },
+   {
+    "zh": "我只会抓到你。",
+    "ork": "I'll only catch ya.",
+    "page": 39
+   },
+   {
+    "zh": "革命万岁",
+    "ork": "Long live da Revolushun",
+    "page": 39
+   },
+   {
+    "zh": "你说什么，谁会在乎？！",
+    "ork": "Wotcha mean, who's gonna care?!",
+    "page": 38
+   },
+   {
+    "zh": "小声点！",
+    "ork": "Keep yer voice down!",
+    "page": 38
+   },
+   {
+    "zh": "现在试着躲躲看！",
+    "ork": "Try dodgin' me now!",
+    "page": 39
+   },
+   {
+    "zh": "战争头目不光要能打，还得是最会捣鼓的！",
+    "ork": "A warboss ain't just da best fighter, he's gotta be da best finker!",
+    "page": 33
+   },
+   {
+    "zh": "他得带小子们去最好的残羹和最好的战利品！",
+    "ork": "He's gotta lead da boyz to da best scraps, and da best loot!",
+    "page": 33
+   },
+   {
+    "zh": "还得快点干，免得我们无聊！",
+    "ork": "An' he's gotta do it quick, so we don't get bored!",
+    "page": 33
+   },
+   {
+    "zh": "伟大绿色对我说话了，给我看了点特别的东西。",
+    "ork": "Da Great Green spoke to me, an' it showed me somefing speshul.",
+    "page": 33
+   },
+   {
+    "zh": "我预见到这个了，我看见了好多东西。",
+    "ork": "I saw dis comin', I saw a lotta fings.",
+    "page": 33
+   },
+   {
+    "zh": "我们需要一个有远见的兽人。",
+    "ork": "We need an ork wiv vision.",
+    "page": 33
+   },
+   {
+    "zh": "他就是那个要带瓦加去星辰的人！",
+    "ork": "He's da one wot's gonna take the Waaagh! to da stars!",
+    "page": 34
+   },
+   {
+    "zh": "他就是那个要烧掉整个星系的人！",
+    "ork": "He's da one wot's gonna burn da galaxy down!",
+    "page": 34
+   },
+   {
+    "zh": "他们会因为这个杀了我们！",
+    "ork": "Dey're gonna kill us for dis!",
+    "page": 38
+   },
+   {
+    "zh": "那不是这个瓦加需要的。",
+    "ork": "Dat's not wot dis Waaagh! needs.",
+    "page": 33
+   },
+   {
+    "zh": "所以那个要领导瓦加的兽人，就是第一个到那道门的头目！",
+    "ork": "So da ork wot's gonna lead da Waaagh! is da boss wot gets to dat gate first!",
+    "page": 34
+   },
+   {
+    "zh": "所以我们怎么知道新战争头目是谁，就像这样，",
+    "ork": "So da way we're gonna find out who da new warboss is gonna be, is like dis,",
+    "page": 33
+   },
+   {
+    "zh": "而且不会是靠毁掉另一个兽人！",
+    "ork": "An' it's not gonna be by just duffin' up anuvver ork!",
+    "page": 33
+   },
+   {
+    "zh": "我没看见下一个战争头目是谁……",
+    "ork": "I didn't see who da next warboss would be…",
+    "page": 33
+   },
+   {
+    "zh": "……但我看见了他会怎么现身，",
+    "ork": "…but I did see how he will reveal himself,",
+    "page": 33
+   },
+   {
+    "zh": "是尖耳朵 skrawnie 小子们造的。",
+    "ork": "Built by da pointy-eared skrawnie gits.",
+    "page": 34
+   },
+   {
+    "zh": "如果找到它，那道门就意味着我们不用靠船移动了！",
+    "ork": "If we find it, dat gate means we ain't gonna need to rely on da ships to move about!",
+    "page": 34
+   },
+   {
+    "zh": "我们可以直接穿过去，走一段，然后出来到有更多小子可以踩的地方。",
+    "ork": "We can just go froo it, walk for a bit, an' den come out somewhere dere's a bunch more gits to stomp.",
+    "page": 34
+   },
+   {
+    "zh": "之后，我们可以把同一件事再做一遍，再一遍，再一遍！",
+    "ork": "An' after dat, we can do da same fing again, an' again, an' again!",
+    "page": 34
+   },
+   {
+    "zh": "你不得不去找！",
+    "ork": "Yoo're gonna hafta go lookin'!",
+    "page": 34
+   }
+  ],
+  "ork2zh": [
+   {
+    "text": "You, you are untying me?’ Skarsnik looked about him, his eyes and mouth wide.",
+    "page": 36
+   },
+   {
+    "text": "What? Ridiculous. Y’know how many boyz I mashed up? It should be more than enough.",
+    "page": 110
+   },
+   {
+    "text": "They call their kings “warboss”, you know.",
+    "page": 62
+   },
+   {
+    "text": "Why? Nurz has been a faithful grot since always. Risen through the ranks, from squig mucker to dok’s assistant.",
+    "page": 180
+   },
+   {
+    "text": "Excellent.’ Grotsnik grinned back, lifting the head via its spinal column and giving it a good sniff.",
+    "page": 55
+   },
+   {
+    "text": "Skarsnik”. He said that, he said Skarsnik!",
+    "page": 12
+   },
+   {
+    "text": "Could it possibly have been Skarsnik?’ Krest beamed.",
+    "page": 12
+   },
+   {
+    "text": "His organs is too spaced out. Tricky to find them all.",
+    "page": 13
+   }
+  ]
+ }
+}

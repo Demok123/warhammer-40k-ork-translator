@@ -1,0 +1,444 @@
+{
+ "version": 1,
+ "corpus_lines_analyzed": 882,
+ "patterns": [
+  {
+   "id": "imperative",
+   "name": "祈使句（动词开头）",
+   "form": "V + NP  —— 兽人语最常见句式",
+   "count": 15,
+   "examples": [
+    "Come back! Come back an’ fight! Grots ain’t dangerous!’ Something hit him in the back of the head, and then the ground loomed up and headbutted him in the face. OceanofPDF.com",
+    "Look, if freedom an’ glory was gonna be won froo cowardice an’ petty feevin’ den grots would already have it!",
+    "Kill my boyz, take my stuff, you ﬁnk you’re big enough to take Korruk da Great Red?’ He dropped his heavy jaw and roared with laughter. Ramus planted his reliquary into the metal between them."
+   ]
+  },
+  {
+   "id": "det_np",
+   "name": "限定词名词短语",
+   "form": "da/dis/dose + 兽人名词  —— 主语骨架",
+   "count": 88,
+   "examples": [
+    "da humies  e.g. So da humies don’t twig wot we’re up to. Dey’re what da humi",
+    "dat git  e.g. Wotcha doin’ wiv dat git?’ the head Disorderly demanded, poi",
+    "da git  e.g. We still gotta make da tunnel go where we want it to, an’ si"
+   ]
+  },
+  {
+   "id": "modal_verb",
+   "name": "情态缩写+动词",
+   "form": "gotta/hafta/wanna/gonna + V",
+   "count": 106,
+   "examples": [
+    "gonna + be ×9",
+    "gonna + get ×5",
+    "should + say ×3",
+    "gotta + be ×3"
+   ]
+  },
+  {
+   "id": "question",
+   "name": "疑问句（兽人语疑问词开头）",
+   "form": "wot/wher/who/… + 句子",
+   "count": 32,
+   "examples": [
+    "How do yoo know wot da gods want?’ someone sneered from the middle of the crowd. Snaggi’s eyes found him almost immediately: scrawny even by grot standards, with the tip of his nose missing.",
+    "Wotcha doin’ wiv dat git?’ the head Disorderly demanded, pointing at the spikie with one claw.",
+    "Who is the lucky target?’ Orikan smiled."
+   ]
+  },
+  {
+   "id": "verb_prep",
+   "name": "动词+介词搭配",
+   "form": "V + wiv/froo/to/…",
+   "count": 40,
+   "examples": [
+    "get out ×5",
+    "find out ×3",
+    "move on ×3",
+    "come to ×2"
+   ]
+  },
+  {
+   "id": "svo",
+   "name": "主谓宾骨架",
+   "form": "(det/ork-noun) V (ork-noun)",
+   "count": 214,
+   "examples": [
+    "to make a  e.g. Somefing’s pain?’ Ufthak repeated. He grabbed the grot that ",
+    "to get et  e.g. I wanted him to get et. He didn’t get et. I was going to reg",
+    "to get da  e.g. We’re gonna need to get da rest of da boyz up here, and have"
+   ]
+  }
+ ],
+ "top_nps": [
+  {
+   "np": "da humies",
+   "count": 21,
+   "example": "So da humies don’t twig wot we’re up to. Dey’re what da humies call a “destruction”.’ He raised his weapon and activated the power ﬁeld."
+  },
+  {
+   "np": "dat git",
+   "count": 6,
+   "example": "Wotcha doin’ wiv dat git?’ the head Disorderly demanded, pointing at the spikie with one claw."
+  },
+  {
+   "np": "da git",
+   "count": 6,
+   "example": "We still gotta make da tunnel go where we want it to, an’ since da git wiv da gun can’t see wot he’s shootin’ at, we need somefing else to do da targetin"
+  },
+  {
+   "np": "da waaagh",
+   "count": 6,
+   "example": "We’re smack in da middle of da Waaagh!, wiv a couple of runtherds behind us – we ain’t goin’ anywhere except froo dat portal. We gotta take dese fings slow,"
+  },
+  {
+   "np": "da warboss",
+   "count": 6,
+   "example": "Da problem where you’re da warboss,"
+  },
+  {
+   "np": "dis git",
+   "count": 4,
+   "example": "Where’re we takin’ dis git, anyway?’ Beez demanded, hauling backwards on the spikie’s head to drag it over a bit of rubble."
+  },
+  {
+   "np": "da humie",
+   "count": 4,
+   "example": "In da humie language, yoo’d call me Ufthak Blackhawk.’ The name was barely any smoother when rendered into mon-keigh sounds, but it was at least vaguely intelligible. Dhaemira stored it away for"
+  },
+  {
+   "np": "da boss",
+   "count": 4,
+   "example": "I fort da boss would want to know ’is squig was okay!"
+  },
+  {
+   "np": "da grot",
+   "count": 3,
+   "example": "It woz da grot!"
+  },
+  {
+   "np": "da warp",
+   "count": 3,
+   "example": "Dis,’ Da Bofﬁn said gleefully, ‘is da Warp Dekapitator. You know how humies choose where dey’re gonna ﬂy through da warp?"
+  },
+  {
+   "np": "dis fing",
+   "count": 3,
+   "example": "Yoo. Get out dere and find out why dere’s boyz landin’ on dis fing."
+  },
+  {
+   "np": "dose humies",
+   "count": 3,
+   "example": "Dey’ve prob’ly got a lot of interestin’ tek, cos dose humies tend to,"
+  },
+  {
+   "np": "dat fing",
+   "count": 2,
+   "example": "He’s not gonna get inside dat fing with a bunch of boyz an’ grots. Or not"
+  },
+  {
+   "np": "da boyz",
+   "count": 2,
+   "example": "We’re gonna need to get da rest of da boyz up here, and have ’em hang around da Gargants,"
+  },
+  {
+   "np": "uvver gitz",
+   "count": 2,
+   "example": "See, some uvver gitz got ’ere first,"
+  }
+ ],
+ "top_svos": [
+  {
+   "triple": "to make a",
+   "count": 2,
+   "example": "Somefing’s pain?’ Ufthak repeated. He grabbed the grot that had been cowering behind his leg, which tried to make a break for freedom far too late and was snared by a hand as big as it was."
+  },
+  {
+   "triple": "to get et",
+   "count": 2,
+   "example": "I wanted him to get et. He didn’t get et. I was going to regret that, oh yes I was Bickrystad me old mucker. Rule free, y’see, always have another plan what can go if your first plans go wrong."
+  },
+  {
+   "triple": "to get da",
+   "count": 2,
+   "example": "We’re gonna need to get da rest of da boyz up here, and have ’em hang around da Gargants,"
+  },
+  {
+   "triple": "gonna stomp da",
+   "count": 2,
+   "example": "So we’re all gonna stomp da humies, an’ take dere tek,"
+  },
+  {
+   "triple": "an take dere",
+   "count": 2,
+   "example": "So we’re all gonna stomp da humies, an’ take dere tek,"
+  },
+  {
+   "triple": "to go round",
+   "count": 2,
+   "example": "Dat would be a shame, when dere’s so many humies to go round."
+  },
+  {
+   "triple": "a look at",
+   "count": 2,
+   "example": "What’s the matter? Your voice box playin’ up? I’ll have a look at it, if you like. No charge."
+  },
+  {
+   "triple": "they get so",
+   "count": 2,
+   "example": "Sometimes they get so caught up in their duties they forget themselves. I’m sure he didn’t mean any harm.’ The grot frowned."
+  },
+  {
+   "triple": "i get glimpses",
+   "count": 1,
+   "example": "Now, I ain’t sayin’ I’m a weirdboy wot’s gonna start spittin’ out propha-sees, or anyfing like dat. But I get glimpses of da gods’ intentions."
+  },
+  {
+   "triple": "dis git anyway",
+   "count": 1,
+   "example": "Where’re we takin’ dis git, anyway?’ Beez demanded, hauling backwards on the spikie’s head to drag it over a bit of rubble."
+  },
+  {
+   "triple": "dat git the",
+   "count": 1,
+   "example": "Wotcha doin’ wiv dat git?’ the head Disorderly demanded, pointing at the spikie with one claw."
+  },
+  {
+   "triple": "gotta take dis",
+   "count": 1,
+   "example": "We gotta take dis git to da big boss, even if it ain’t dead."
+  }
+ ],
+ "drop_chars": [
+  "的",
+  "了",
+  "们",
+  "是",
+  "在",
+  "和",
+  "与",
+  "就",
+  "都",
+  "也",
+  "都",
+  "很",
+  "把",
+  "被",
+  "吗",
+  "呢",
+  "啊",
+  "吧",
+  "之",
+  "于",
+  "并",
+  "而",
+  "却",
+  "只",
+  "又",
+  "再",
+  "还",
+  "太",
+  "极",
+  "最",
+  "更",
+  "着",
+  "过"
+ ],
+ "ch_add": {
+  "这": "Dis",
+  "那": "Dat",
+  "这个": "Dis",
+  "那个": "Dat",
+  "男孩": "Boyz",
+  "男孩们": "Boyz"
+ },
+ "examples": {
+  "zh2ork": [
+   {
+    "zh": "就是这个门！",
+    "ork": "So dis gate!",
+    "page": 34
+   },
+   {
+    "zh": "它在人类城市下面？哪儿？",
+    "ork": "It's under da humie city? Where?",
+    "page": 34
+   },
+   {
+    "zh": "战争头目死了。战争头目万岁。",
+    "ork": "Da warboss is dead. Long live da warboss.",
+    "page": 33
+   },
+   {
+    "zh": "你杀了个兽人！是个放牧员！",
+    "ork": "Ya killed an ork! A runtherd!",
+    "page": 40
+   },
+   {
+    "zh": "那儿有一堆大军阀都想当战争头目",
+    "ork": "Dere's a bunch of big bosses wot all wanna be warboss",
+    "page": 38
+   },
+   {
+    "zh": "我只会抓到你。",
+    "ork": "I'll only catch ya.",
+    "page": 39
+   },
+   {
+    "zh": "革命万岁",
+    "ork": "Long live da Revolushun",
+    "page": 39
+   },
+   {
+    "zh": "你说什么，谁会在乎？！",
+    "ork": "Wotcha mean, who's gonna care?!",
+    "page": 38
+   },
+   {
+    "zh": "小声点！",
+    "ork": "Keep yer voice down!",
+    "page": 38
+   },
+   {
+    "zh": "现在试着躲躲看！",
+    "ork": "Try dodgin' me now!",
+    "page": 39
+   },
+   {
+    "zh": "战争头目不光要能打，还得是最会捣鼓的！",
+    "ork": "A warboss ain't just da best fighter, he's gotta be da best finker!",
+    "page": 33
+   },
+   {
+    "zh": "他得带小子们去最好的残羹和最好的战利品！",
+    "ork": "He's gotta lead da boyz to da best scraps, and da best loot!",
+    "page": 33
+   },
+   {
+    "zh": "还得快点干，免得我们无聊！",
+    "ork": "An' he's gotta do it quick, so we don't get bored!",
+    "page": 33
+   },
+   {
+    "zh": "伟大绿色对我说话了，给我看了点特别的东西。",
+    "ork": "Da Great Green spoke to me, an' it showed me somefing speshul.",
+    "page": 33
+   },
+   {
+    "zh": "我预见到这个了，我看见了好多东西。",
+    "ork": "I saw dis comin', I saw a lotta fings.",
+    "page": 33
+   },
+   {
+    "zh": "我们需要一个有远见的兽人。",
+    "ork": "We need an ork wiv vision.",
+    "page": 33
+   },
+   {
+    "zh": "他就是那个要带瓦加去星辰的人！",
+    "ork": "He's da one wot's gonna take the Waaagh! to da stars!",
+    "page": 34
+   },
+   {
+    "zh": "他就是那个要烧掉整个星系的人！",
+    "ork": "He's da one wot's gonna burn da galaxy down!",
+    "page": 34
+   },
+   {
+    "zh": "他们会因为这个杀了我们！",
+    "ork": "Dey're gonna kill us for dis!",
+    "page": 38
+   },
+   {
+    "zh": "那不是这个瓦加需要的。",
+    "ork": "Dat's not wot dis Waaagh! needs.",
+    "page": 33
+   },
+   {
+    "zh": "所以那个要领导瓦加的兽人，就是第一个到那道门的头目！",
+    "ork": "So da ork wot's gonna lead da Waaagh! is da boss wot gets to dat gate first!",
+    "page": 34
+   },
+   {
+    "zh": "所以我们怎么知道新战争头目是谁，就像这样，",
+    "ork": "So da way we're gonna find out who da new warboss is gonna be, is like dis,",
+    "page": 33
+   },
+   {
+    "zh": "而且不会是靠毁掉另一个兽人！",
+    "ork": "An' it's not gonna be by just duffin' up anuvver ork!",
+    "page": 33
+   },
+   {
+    "zh": "我没看见下一个战争头目是谁……",
+    "ork": "I didn't see who da next warboss would be…",
+    "page": 33
+   },
+   {
+    "zh": "……但我看见了他会怎么现身，",
+    "ork": "…but I did see how he will reveal himself,",
+    "page": 33
+   },
+   {
+    "zh": "是尖耳朵 skrawnie 小子们造的。",
+    "ork": "Built by da pointy-eared skrawnie gits.",
+    "page": 34
+   },
+   {
+    "zh": "如果找到它，那道门就意味着我们不用靠船移动了！",
+    "ork": "If we find it, dat gate means we ain't gonna need to rely on da ships to move about!",
+    "page": 34
+   },
+   {
+    "zh": "我们可以直接穿过去，走一段，然后出来到有更多小子可以踩的地方。",
+    "ork": "We can just go froo it, walk for a bit, an' den come out somewhere dere's a bunch more gits to stomp.",
+    "page": 34
+   },
+   {
+    "zh": "之后，我们可以把同一件事再做一遍，再一遍，再一遍！",
+    "ork": "An' after dat, we can do da same fing again, an' again, an' again!",
+    "page": 34
+   },
+   {
+    "zh": "你不得不去找！",
+    "ork": "Yoo're gonna hafta go lookin'!",
+    "page": 34
+   }
+  ],
+  "ork2zh": [
+   {
+    "text": "You, you are untying me?’ Skarsnik looked about him, his eyes and mouth wide.",
+    "page": 36
+   },
+   {
+    "text": "What? Ridiculous. Y’know how many boyz I mashed up? It should be more than enough.",
+    "page": 110
+   },
+   {
+    "text": "They call their kings “warboss”, you know.",
+    "page": 62
+   },
+   {
+    "text": "Why? Nurz has been a faithful grot since always. Risen through the ranks, from squig mucker to dok’s assistant.",
+    "page": 180
+   },
+   {
+    "text": "Excellent.’ Grotsnik grinned back, lifting the head via its spinal column and giving it a good sniff.",
+    "page": 55
+   },
+   {
+    "text": "Skarsnik”. He said that, he said Skarsnik!",
+    "page": 12
+   },
+   {
+    "text": "Could it possibly have been Skarsnik?’ Krest beamed.",
+    "page": 12
+   },
+   {
+    "text": "His organs is too spaced out. Tricky to find them all.",
+    "page": 13
+   }
+  ]
+ }
+}
