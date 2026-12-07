@@ -72,6 +72,24 @@ immediately (used for screenshots and regression).
   Black Library originals above (with page numbers) for translation research and commentary
   only; copyright remains with Games Workshop. This project does not distribute novel texts
 
+## Copyright & Compliance
+
+- This is a **non-commercial fan work**, not affiliated with or endorsed by Games Workshop.
+  "Warhammer 40,000" and all related settings and trademarks are the property of
+  Games Workshop Limited.
+- Example sentences and "Try" samples are **short quotations** (single sentences, at most two
+  per entry, ~10 KB in total across the repository) from published Black Library originals,
+  with page numbers, used solely for linguistic commentary and translation research, relying on
+  the quotation exception under copyright law (fair use / fair dealing). **No full novel text,
+  chapter, or passage-level excerpts are distributed**; the source corpus and the original
+  glossary spreadsheet are not included in this repository.
+- Quoted content is confined to the `examples` field of `data/lexicon_v2.json` and `examples` of
+  `grammar_v1.json` — fully data-driven and **removable in one step without affecting the
+  translation engine**. If Games Workshop or any rights holder requests removal of a quotation,
+  open an issue and it will be honored.
+- The code is MIT-licensed; GW setting content (names, settings, quoted text) is not licensed
+  under MIT.
+
 ## License
 
 MIT (see LICENSE). Warhammer 40,000 and related settings/trademarks are the property of

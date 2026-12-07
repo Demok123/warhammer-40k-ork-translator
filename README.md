@@ -53,6 +53,13 @@ python scripts/build_lexicon.py   # 合并语法产物进词典
 - 语言条目参考：Lexicanum「Ork Language」、萌娘百科「欧克蛮人」、vgover 阵营聚焦、B站 LEX 翻译、游侠网 Brazen 绿皮翻译、贴吧/NGA 社区用语、全战汉化
 - **例句版权说明**：词典例句与「试试」示例引自上述 Black Library 原著（附页码），仅用于翻译研究与评论，版权归 Games Workshop 所有；本项目不分发原著全文
 
+## 版权与合规
+
+- 本项目为**非商业粉丝作品**，与 Games Workshop 无关联、未获其背书；"Warhammer 40,000" 及相关设定与商标归 Games Workshop Limited 所有。
+- 例句与「试试」示例为已出版 Black Library 原著的**短句引用**（单句、每条目 ≤2 句、全仓合计约 1 万字符），标注页码，仅用于语言评论与翻译研究，依据著作权法引用例外（fair use / fair dealing）。**本项目不分发任何小说全文、章节或段落级摘录**；语料全文与对照表源文件均不在仓库中。
+- 引用内容集中于 `data/lexicon_v2.json` 的 `examples` 字段与 `grammar_v1.json` 的 `examples`，完全数据驱动，**可一键移除且不影响翻译引擎**；若 Games Workshop 或权利方要求移除任一引用，请提 Issue，将立即执行。
+- 代码部分以 MIT 授权；GW 设定内容（名称、设定、引用文本）不在 MIT 授权范围内。
+
 ## License
 
 MIT（见 LICENSE）。战锤 40,000 相关设定与商标归 Games Workshop Limited 所有。
