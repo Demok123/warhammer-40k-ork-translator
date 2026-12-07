@@ -169,6 +169,21 @@ FALLBACK_EN = {
     "然后": "then", "首先": "first", "最后": "finally", "或者": "or",
     "跟": "with", "同": "with", "向": "toward", "从": "from",
     "到": "to", "用": "with", "为": "for", "给": "for",
+    "万岁": "long live", "死了": "died", "死亡": "death", "活着": "alive",
+}
+
+# ---------- 3.46 英文→中文 兜底（ork2zh 方向：语料里混排的通用英语动词/系词） ----------
+EN_FN_ZH = {
+    "die": "死", "dead": "死的", "died": "死了", "live": "活", "alive": "活",
+    "is": "是", "are": "是", "was": "是", "were": "是", "be": "是",
+    "not": "不", "no": "不", "yes": "是", "all": "所有", "very": "很",
+    "too": "太", "big": "大", "small": "小", "good": "好", "bad": "坏",
+    "go": "走", "come": "来", "see": "看", "know": "知道", "want": "想要",
+    "must": "必须", "kill": "杀", "fight": "打", "war": "战争",
+    "city": "城市", "gate": "门", "ship": "船", "gun": "枪", "blood": "血",
+    "fire": "火", "green": "绿", "strong": "强", "fast": "快",
+    "now": "现在", "today": "今天", "long": "长", "dead": "死的",
+    "long live": "万岁",
 }
 
 # ---------- 3.5 兽人语功能词（语料高频，逆向用） ----------
@@ -220,6 +235,8 @@ for k, v in ch2ork.items():
     ork2zh.setdefault(v.lower(), k)
 for k, v in ORK_FN_WORDS.items():
     ork2zh.setdefault(k.strip(), v)
+for k, v in EN_FN_ZH.items():
+    ork2zh.setdefault(k, v)
 
 out = {
     "source": "兽人语对照表_v2.xlsx + GW40K小说语料逆向(4451句/73书)",
