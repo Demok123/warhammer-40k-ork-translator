@@ -8,11 +8,12 @@ use crate::lexicon::{AlphabetEntry, Examples, Lexicon, Pattern, WordEntry};
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Kind {
-    Semantic, // 词典意译
-    OrkWord,  // 本身就是兽人语词
-    Symbol,   // 标点/符号
-    Number,   // 数字
-    Missing,  // 未收录（保留原文）
+    Semantic,    // 词典意译
+    OrkWord,     // 本身就是兽人语词
+    EnFallback,  // 英文兜底（中文→通用英文）
+    Symbol,      // 标点/符号
+    Number,      // 数字
+    Missing,     // 未收录（保留原文）
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -124,6 +125,9 @@ pub struct Engine {
     pub ork_phrase_max: usize,
     /// 中文虚词剥离表（语法挖掘：Ork 无对应虚词，翻译时剥离）
     pub drop_chars: std::collections::HashSet<char>,
+    /// 中文→英文兜底表（第一层未命中时启用）
+    pub fallback_en: HashMap<String, String>,
+    pub fb_max: usize,
     /// 中文词目 → 英文 gloss（words.zh 同义词的平行 en）
     pub zh2en: HashMap<String, String>,
     /// 兽人语词 → 英文 gloss（语料/词典实证）
@@ -211,6 +215,8 @@ impl Engine {
             ork_phrases,
             ork_phrase_max,
             drop_chars,
+            fb_max: lex.fallback_en.keys().map(|k| k.chars().count()).max().unwrap_or(1),
+            fallback_en: lex.fallback_en.clone(),
             zh2en,
             en_lookup,
             examples: lex.examples.clone(),
@@ -281,6 +287,18 @@ impl Engine {
         None
     }
 
+    /// 英文兜底命中（第一层未命中时）
+    fn fb_hit(&self, chars: &[char], i: usize) -> Option<(usize, String)> {
+        let max = self.fb_max.min(chars.len() - i);
+        for l in (1..=max).rev() {
+            let term: String = chars[i..i + l].iter().collect();
+            if let Some(en) = self.fallback_en.get(&term) {
+                return Some((l, en.clone()));
+            }
+        }
+        None
+    }
+
     fn zh_translate(&self, seg: &str) -> Vec<Piece> {
         let chars: Vec<char> = seg.chars().collect();
         let n = chars.len();
@@ -310,12 +328,20 @@ impl Engine {
                 i += len;
                 continue;
             }
-            // 未命中的连续汉字 → 保留原文并标记
+            // 第二层：英文兜底
+            if let Some((len, en)) = self.fb_hit(&chars, i) {
+                let term: String = chars[i..i + len].iter().collect();
+                pieces.push(Piece { src: term, out: en, kind: Kind::EnFallback });
+                i += len;
+                continue;
+            }
+            // 第三层：未命中的连续汉字 → 保留原文并标记
             let mut j = i + 1;
             while j < n
                 && is_cjk(chars[j])
                 && !self.drop_chars.contains(&chars[j])
                 && self.zh_hit(&chars, j).is_none()
+                && self.fb_hit(&chars, j).is_none()
             {
                 j += 1;
             }
@@ -601,7 +627,10 @@ pub fn run(engine: &Engine, text: &str, mode: &str) -> TransResult {
     } else {
         Engine::cleanup_spaces(&en_parts.join(" "))
     };
-    let matched = pieces.iter().filter(|p| matches!(p.kind, Kind::Semantic | Kind::OrkWord)).count();
+    let matched = pieces
+        .iter()
+        .filter(|p| matches!(p.kind, Kind::Semantic | Kind::OrkWord | Kind::EnFallback))
+        .count();
     let missing = pieces.iter().filter(|p| p.kind == Kind::Missing).count();
     let coverage = if matched + missing > 0 {
         matched as f64 / (matched + missing) as f64

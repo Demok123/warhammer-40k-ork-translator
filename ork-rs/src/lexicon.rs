@@ -70,6 +70,8 @@ pub struct Lexicon {
     #[serde(default)]
     pub drop_chars: Vec<String>,
     #[serde(default)]
+    pub fallback_en: std::collections::HashMap<String, String>,
+    #[serde(default)]
     pub grammar: Vec<Pattern>,
     #[serde(default)]
     pub top_nps: Vec<serde_json::Value>,

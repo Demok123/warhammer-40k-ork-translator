@@ -130,6 +130,47 @@ CN_SLANG = {
     "头头": "Nob",
 }
 
+# ---------- 3.45 中文→英文兜底表（第二层 fallback；第一层 ch2ork 未命中时启用） ----------
+# 兽人语本质是"带口音的英语"，兜底词插英文比插中文字符自然；
+# 仅收高频通用词，不与 ch2ork 冲突（第一层优先）；兜底表也没有的才保留原文。
+FALLBACK_EN = {
+    "时候": "time", "时间": "time", "赢": "win", "带领": "lead", "领导": "lead",
+    "需要": "need", "更多": "more", "我们": "we", "你们": "you", "他们": "they",
+    "咱们": "we", "打": "fight", "吃": "eat", "喝": "drink", "看": "see",
+    "走": "walk", "来": "come", "去": "go", "说": "say", "想": "think",
+    "知道": "know", "认为": "reckon", "想要": "want", "必须": "must",
+    "可以": "can", "能够": "can", "是": "be", "有": "have", "没有": "haven't",
+    "不": "not", "很": "very", "太": "too", "最": "most", "都": "all",
+    "也": "also", "就": "just", "还": "still", "再": "again", "这": "this",
+    "那": "that", "哪": "which", "谁": "who", "什么": "what", "怎么": "how",
+    "多少": "how-many", "哪里": "where", "现在": "now", "今天": "today",
+    "明天": "tomorrow", "昨天": "yesterday", "地方": "place", "东西": "thing",
+    "事情": "matter", "工作": "work", "战争": "war", "战斗": "battle",
+    "军队": "army", "城市": "city", "船": "ship", "武器": "weapon",
+    "枪": "gun", "刀": "knife", "朋友": "friend", "敌人": "enemy",
+    "部落": "tribe", "氏族": "clan", "神": "god", "力量": "power",
+    "荣誉": "glory", "荣耀": "glory", "死亡": "death", "死": "die",
+    "杀": "kill", "血": "blood", "火": "fire", "绿": "green", "大": "big",
+    "小": "small", "多": "many", "少": "few", "好": "good", "坏": "bad",
+    "快": "fast", "慢": "slow", "强": "strong", "弱": "weak",
+    "勇敢": "brave", "害怕": "afraid", "高兴": "happy", "生气": "angry",
+    "防守": "defend", "守": "guard", "跑": "run", "跳": "jump",
+    "飞": "fly", "建": "build", "造": "make", "修": "fix",
+    "破坏": "destroy", "保护": "protect", "帮助": "help", "跟随": "follow",
+    "命令": "order", "服从": "obey", "背叛": "betray", "活": "live",
+    "出生": "born", "成长": "grow", "学习": "learn", "教": "teach",
+    "休息": "rest", "睡觉": "sleep", "起床": "wake", "你": "you",
+    "他": "he", "她": "she", "它": "it", "所有": "all", "每个": "every",
+    "一些": "some", "很多": "many", "一点": "a-bit", "非常": "very",
+    "特别": "special", "真的": "really", "也许": "maybe", "可能": "maybe",
+    "一定": "certainly", "终于": "finally", "突然": "suddenly",
+    "一直": "always", "经常": "often", "有时候": "sometimes",
+    "因为": "because", "所以": "so", "但是": "but", "如果": "if",
+    "然后": "then", "首先": "first", "最后": "finally", "或者": "or",
+    "跟": "with", "同": "with", "向": "toward", "从": "from",
+    "到": "to", "用": "with", "为": "for", "给": "for",
+}
+
 # ---------- 3.5 兽人语功能词（语料高频，逆向用） ----------
 ORK_FN_WORDS = {
     "da": "那（冠词）", "dat": "那", "dat's": "那是", "dis": "这",
@@ -205,6 +246,9 @@ if GPATH.exists():
     out["top_nps"] = g.get("top_nps", [])
     out["top_svos"] = g.get("top_svos", [])
     out["examples"] = g.get("examples", {})
+
+# 英文兜底层无条件写入
+out["fallback_en"] = FALLBACK_EN
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

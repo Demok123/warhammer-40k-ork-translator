@@ -304,6 +304,7 @@ impl OrkApp {
                         ui.add_space(10.0);
                         legend_dot(ui, SKIN, "意译");
                         legend_dot(ui, TEEF, "兽人语直用");
+                        legend_dot(ui, RUST, "英文兜底");
                         legend_dot(ui, MOSS, "未收录");
                     });
                     ui.add_space(4.0);
@@ -318,6 +319,7 @@ impl OrkApp {
                             let (col, txt) = match p.kind {
                                 Kind::Semantic => (SKIN, format!("{}{} → {}", p.src, mid, p.out)),
                                 Kind::OrkWord => (TEEF, format!("{}{} ≡ {}", p.src, mid, p.out)),
+                                Kind::EnFallback => (RUST, format!("{} → {}", p.src, p.out)),
                                 Kind::Missing => (MOSS, format!("{} …", p.src)),
                                 Kind::Symbol | Kind::Number => continue,
                             };

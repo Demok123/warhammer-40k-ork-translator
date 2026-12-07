@@ -28,6 +28,10 @@ words, 40+ community function words, and 21 whole-word mappings for Chinese fan 
   shows similar-corpus-example retrieval
 - **WAAAGH coverage meter**: a tooth-shaped energy bar shows dictionary coverage; uncovered words
   are kept verbatim and marked (honest failure, no hallucination)
+- **Three-tier fallback**: Ork dictionary → generic Chinese→English fallback table (~140 high-frequency
+  words) → keep verbatim and mark; Ork is essentially accented English, so an English word reads
+  better than a stray Chinese character
+- **Function-word stripping**: meaningless particles (的了会能跟从到用为给…) are deleted at output time
 - **No pinyin**: the community explicitly rejected transliteration output; uncovered words stay as-is
 - **CLI**: `ork-cli.exe --cli "text" [--mode zh2ork|ork2zh] [--json]`
 
