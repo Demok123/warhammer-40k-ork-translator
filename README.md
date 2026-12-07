@@ -1,5 +1,7 @@
 # 战锤40k兽人语翻译器
 
+**中文** | [English](README.en.md)
+
 中↔兽人语（Ork / 欧克蛮人）双向语义翻译工具。Rust + egui 桌面端 + CLI，零依赖单文件 exe，离线可用。
 
 词典不是拍脑袋编的：152 词目来自《兽人语对照表》，再经 **GW40K 小说语料逆向**（3952 句清洗后兽人对白 / 97 本书命中：Warboss、Ghazghkull Thraka、Brutal Kunnin、Grotsnik、Skarsnik、Da Big Dakka 等 Black Library 原著）补入 34 个高频缺口词、40+ 社区黑话功能词与 21 条中文圈黑话整词映射（老大→Boss、搞哥→Gork、史古格→Squig…）。
