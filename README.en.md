@@ -28,9 +28,10 @@ words, 40+ community function words, and 21 whole-word mappings for Chinese fan 
   shows similar-corpus-example retrieval
 - **WAAAGH coverage meter**: a tooth-shaped energy bar shows dictionary coverage; uncovered words
   are kept verbatim and marked (honest failure, no hallucination)
-- **Three-tier fallback**: Ork dictionary → generic Chinese→English fallback table (~140 high-frequency
-  words) → keep verbatim and mark; Ork is essentially accented English, so an English word reads
-  better than a stray Chinese character
+- **Four-tier fallback**: Ork dictionary → CC-CEDICT-derived fallback table (103k words incl. 9k
+  single characters, so every Han character has an English exit) → hand-curated overrides → keep
+  verbatim and mark; paragraph-level scans show zero Chinese leakage; Ork is essentially accented
+  English, so an English word reads better than a stray Chinese character
 - **Function-word stripping**: meaningless particles (的了会能跟从到用为给…) are deleted at output time
 - **No pinyin**: the community explicitly rejected transliteration output; uncovered words stay as-is
 - **CLI**: `ork-cli.exe --cli "text" [--mode zh2ork|ork2zh] [--json]`
@@ -72,6 +73,8 @@ immediately (used for screenshots and regression).
 - Linguistic references: Lexicanum "Ork Language", Moegirlpedia "欧克蛮人", vgover faction
   feature, Bilibili LEX translations, Brazen's Ork translations (ali213), Tieba/NGA community
   usage, Total War汉化
+- English fallback data: derived from [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
+  (© MDBG, CC BY-SA 4.0) — simplified-Chinese→English first-gloss table (`data/cedict_fb.json`, 103,243 entries)
 - **Quotation copyright note**: dictionary examples and "Try" samples are quoted from the
   Black Library originals above (with page numbers) for translation research and commentary
   only; copyright remains with Games Workshop. This project does not distribute novel texts

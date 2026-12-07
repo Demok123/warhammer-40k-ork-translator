@@ -80,6 +80,34 @@ GUI chips 新增锈橙色"英文兜底"类 + 图例。验证：
 `我们会赢的→Waa win`、`什么时候进攻→Wot time Rukk`、`因为大头目很勇敢→because Warboss brave`、
 `带领男孩们进攻城市的时候→lead Boyz Rukk Dur time`。
 
+## v2.4 PoC 结论：Haidass-Translate-143M 不集成（2026-12-07）
+
+用户提议"删虚词后内置 Haidass-Translate-143M 兜底"。PoC 实测（GGUF Q8_0，179.5 MB，
+umeiko repack）：
+- ollama 0.40 导入：词级/句级全坏（`1.` / 空 / `1. brave`）
+- llama.cpp b12919 llama-server（GPU 4090，原生 chat template，用户既有 D:\llama 部署）：
+  词级与模型卡官方例句同样退化（空 / `…` / `▪`），延迟极好（5–90 ms）但输出不可用
+- 模型卡自身成绩基于 transformers + bf16 safetensors + 官方 chat_template；
+  失败面在 **GGUF 分发路径**（repack 或模板适配），非权重本身
+判定：**不集成**。180 MB 换 garbage 输出不成立；维持三层兜底（词典→精选EN表→保留原文），
+零依赖、0 ms、确定性。若日后重试：先验证 bf16 safetensors + transformers 路径，
+或换 llama.cpp 版本/其他量化；GGUF 路径跑通前不写进 exe。
+PoC 残留：`ork-rs/.scratch/models/haidass-143m-q8_0.gguf`（179.5 MB，git 忽略）、
+`scripts/poc_haidass.py`、`.scratch/poc_*.json`。
+
+## v2.5 CC-CEDICT 兜底扩表：段落级零中文泄漏（2026-12-07）
+
+用户要求"扩 en 表，保证大部分情况下无论如何不泄露中文"。
+- 数据：MDBG CC-CEDICT（CC BY-SA 4.0）125,557 行 → 解析取简体列头词、首义、去姓氏优先 →
+  `data/cedict_fb.json` 103,243 条（9,152 单字）。单字条目=任何汉字的英文出口。
+- 引擎顺序改为：tier1 词典 → fb 多字(≥2) → 单字虚词剥离 → fb 单字 → Missing。
+  多字词优先于虚词剥离（修"会议"被"会"拆坏）；单字虚词仍剥（"我们会赢的"→Waa win）。
+  注意 tier1 表映射优先于剥离：的→Og、和→Ug 是用户旧表语义，保留。
+- 验证：5 段落（含 赑屃/踟蹰/把握 等生僻词）汉字泄漏 = 0。
+- 代价：exe 3.6→7.2 MB；确定性、0 依赖不变。
+- 解析坑：CEDICT 行格式 `繁 简 [pinyin] /gloss/`，首版误按"繁==简"过滤丢 8 万词；
+  姓氏释义（surname X）延后到无其他释义时兜底。
+
 ## 后续可做
 
 - 中文助词"们/了/的"等虚词未映射（保留原文属预期）；可考虑引擎级 plural-z 后缀处理。

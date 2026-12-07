@@ -264,8 +264,13 @@ if GPATH.exists():
     out["top_svos"] = g.get("top_svos", [])
     out["examples"] = g.get("examples", {})
 
-# 英文兜底层无条件写入
-out["fallback_en"] = FALLBACK_EN
+# 英文兜底层无条件写入：CC-CEDICT 派生表（40997 条，含单字）打底 + 精选表覆盖
+CEDICT_FB = OUT.parent / "cedict_fb.json"
+fallback = {}
+if CEDICT_FB.exists():
+    fallback.update(json.loads(CEDICT_FB.read_text(encoding="utf-8")))
+fallback.update(FALLBACK_EN)  # 精选表优先（手工挑的更贴语境）
+out["fallback_en"] = fallback
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -15,7 +15,7 @@
 - **语法挖掘**：882 句 tier1 轻量句法分析 → 祈使句 / det-NP / 情态+动词 / 疑问 / 动+介 / SVO 骨架 六类模式库（GUI「语法」页）；中文虚词剥离表进引擎
 - **语料示例**：「试试」chips 从语料库抽取（32 对人工蒸馏对齐句对，兽人语侧为原著 verbatim + 页码）；输出附相似语料例句检索
 - **WAAAGH 覆盖率**：牙形能量条显示词典覆盖率，未收录词保留原文并标记（诚实失败，不幻觉）
-- **三层兜底**：兽人语词典 → 通用中→英兜底表（~140 高频词）→ 保留原文标记；兽人语本质是带口音的英语，插英文比插中文字符自然
+- **四层兜底**：兽人语词典 → CC-CEDICT 派生兜底表（10.3 万词，含 9 千单字条目，任何汉字都有英文出口）→ 精选手工表覆盖 → 保留原文标记；实测段落级中文零泄漏；兽人语本质是带口音的英语，插英文比插中文字符自然
 - **虚词剥离**：无意义虚词（的了会能跟从到用为给…）输出时直接删除，不产生噪声
 - **无拼音**：社区明确否决音译输出；未收录词保留原文
 - **CLI**：`ork-cli.exe --cli "文本" [--mode zh2ork|ork2zh] [--json]`
@@ -53,6 +53,7 @@ python scripts/build_lexicon.py   # 合并语法产物进词典
 
 - 战锤 40,000 / 兽人设定与小说：Games Workshop / Black Library（Warboss、Prophet of the Waaagh!、Brutal Kunnin、Grotsnik da Mad Dok、Skarsnik 等）
 - 语言条目参考：Lexicanum「Ork Language」、萌娘百科「欧克蛮人」、vgover 阵营聚焦、B站 LEX 翻译、游侠网 Brazen 绿皮翻译、贴吧/NGA 社区用语、全战汉化
+- 英文兜底数据：[CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)（© MDBG，CC BY-SA 4.0）派生的简中→英首义表（`data/cedict_fb.json`，103,243 条）
 - **例句版权说明**：词典例句与「试试」示例引自上述 Black Library 原著（附页码），仅用于翻译研究与评论，版权归 Games Workshop 所有；本项目不分发原著全文
 
 ## 版权与合规

@@ -287,16 +287,20 @@ impl Engine {
         None
     }
 
-    /// 英文兜底命中（第一层未命中时）
-    fn fb_hit(&self, chars: &[char], i: usize) -> Option<(usize, String)> {
+    /// 英文兜底命中（min_len 起向上贪心；min_len=2 用于"词优先于虚词剥离"）
+    fn fb_hit_from(&self, chars: &[char], i: usize, min_len: usize) -> Option<(usize, String)> {
         let max = self.fb_max.min(chars.len() - i);
-        for l in (1..=max).rev() {
+        for l in (min_len..=max).rev() {
             let term: String = chars[i..i + l].iter().collect();
             if let Some(en) = self.fallback_en.get(&term) {
                 return Some((l, en.clone()));
             }
         }
         None
+    }
+
+    fn fb_hit(&self, chars: &[char], i: usize) -> Option<(usize, String)> {
+        self.fb_hit_from(chars, i, 1)
     }
 
     fn zh_translate(&self, seg: &str) -> Vec<Piece> {
@@ -315,20 +319,27 @@ impl Engine {
                 i = j;
                 continue;
             }
-            // 语法层：中文虚词剥离（Ork 语法无对应虚词）
-            if self.drop_chars.contains(&chars[i]) {
-                let s: String = chars[i..i + 1].iter().collect();
-                pieces.push(Piece { src: s, out: String::new(), kind: Kind::Symbol });
-                i += 1;
-                continue;
-            }
             if let Some((len, ork)) = self.zh_hit(&chars, i) {
                 let term: String = chars[i..i + len].iter().collect();
                 pieces.push(Piece { src: term, out: ork, kind: Kind::Semantic });
                 i += len;
                 continue;
             }
-            // 第二层：英文兜底
+            // 第二层 a：多字英文兜底词（词优先于单字虚词剥离，防"会议"被"会"拆坏）
+            if let Some((len, en)) = self.fb_hit_from(&chars, i, 2) {
+                let term: String = chars[i..i + len].iter().collect();
+                pieces.push(Piece { src: term, out: en, kind: Kind::EnFallback });
+                i += len;
+                continue;
+            }
+            // 语法层：单字中文虚词剥离（Ork 语法无对应虚词）
+            if self.drop_chars.contains(&chars[i]) {
+                let s: String = chars[i..i + 1].iter().collect();
+                pieces.push(Piece { src: s, out: String::new(), kind: Kind::Symbol });
+                i += 1;
+                continue;
+            }
+            // 第二层 b：单字英文兜底（CEDICT 单字条目，任何汉字都有英文出口）
             if let Some((len, en)) = self.fb_hit(&chars, i) {
                 let term: String = chars[i..i + len].iter().collect();
                 pieces.push(Piece { src: term, out: en, kind: Kind::EnFallback });
